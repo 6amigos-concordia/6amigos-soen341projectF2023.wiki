@@ -53,6 +53,10 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)
 ### Haifaa Janoudi
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+ 2 hours         | 21/09/2023       | user stories backlog for sprint #1
+
 
 ## Backend Developers
 ### Jainam Shah
