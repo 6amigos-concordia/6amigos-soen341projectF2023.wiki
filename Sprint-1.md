@@ -44,14 +44,13 @@ Users can easily navigate through the map.
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+ 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Reasearch(React.js)
 ### Haifaa Janoudi
 
 ## Backend Developers
 ### Jainam Shah
-Duration of Task | Date (dd/mm/yy)  | Description of Task
--------------    | -------------    | -------------
-1 hour           | 14/09/2023       | Created Github repository and added collaborators.
-1 hour           | 17/09/2023       | Learned about Spring Boot, and created server-side infrastructure.
 ### Khanh Huy Nguyen
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
