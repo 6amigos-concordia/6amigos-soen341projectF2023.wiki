@@ -2,6 +2,45 @@
 ## Backlogs
 ## User stories
 
+4 user stories backlog for Sprint 1 (4 user stories with exceptional clarity, well-defined acceptance criteria, and realistic priorities.)
+
+User Story 1: Searching for a Property
+
+- User Type: Property buyer
+- Description: Properties need to be displayed depending on the user’s preferred areas and price ranges.
+- Acceptance Criteria:
+The buyer can enter the city or zip code in the search bar.
+Give more suggestions for the user, ex: neighbourhoods around the preferred area.
+Navigate the user to a page containing properties list of the preferred area.
+Each property listing includes images, prices, details and mortgage calculation. 
+
+User Story 2: Save Favourite Listings
+
+- User Type: Property Buyer
+- Description: Users can save listings they wish to visit or buy. 
+- Acceptance Criteria:
+Each property could be easily saved in the user’s preferences. 
+User can easily access their saved properties under the Favourites section on the homepage. 
+
+User Story 3: Contact the broker/agent of the property
+
+- User Type: Property Buyer
+- Description: Easy contact with the agent of the listed property for more inquiries and details.
+- Acceptance Criteria:
+The “contact agent” option must be available under all of the listed properties.
+When the contact agent button is selected, the user will be able to view the agent’s coordinates to communicate with them.
+In case the agent does not answer the phone call, sending an email option is available.
+
+User Story 4: View available properties on map
+
+- User Type: Property Buyer
+- Description: Viewing the available properties on the map to allow the buyer to view proximity parks, schools, grocery stores and more. 
+- Acceptance Criteria:
+The view on map option is available within the search bar.
+Choosing the “show on map option” will allow the user to view the listed properties on the map within their desired area.
+Users can easily navigate through the map. 
+
+
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
