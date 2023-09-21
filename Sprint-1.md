@@ -48,6 +48,10 @@ Users can easily navigate through the map.
 
 ## Backend Developers
 ### Jainam Shah
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+1 hour           | 14/09/2023       | Created Github repository and added collaborators.
+1 hour           | 17/09/2023       | Learned about Spring Boot, and created server-side infrastructure.
 ### Khanh Huy Nguyen
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
