@@ -54,3 +54,6 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  1 hour          | 17/09/2023       | Updated README.md and Created Wiki pages
 
 ### Kaothar Reda
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+ 2 hour          | 20/09/2023       | Tutorial videos on Spring Framework and Spring Boot 
