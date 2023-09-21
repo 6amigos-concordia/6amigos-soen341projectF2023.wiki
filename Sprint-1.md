@@ -43,10 +43,15 @@ Users can easily navigate through the map.
 
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+ 1 hour          | 21/09/2023       | Updated README.md (Frontend Approach and Technology )
+ 2,5 hours       | 21/09/2023       | Figma Set-Up and Task Breakdown( Needed Components )
+
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Reasearch(React.js)
+ 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)
 ### Haifaa Janoudi
 
 ## Backend Developers
