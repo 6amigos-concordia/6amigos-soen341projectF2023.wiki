@@ -1,6 +1,7 @@
 ## Tasks
 ## Backlogs
 ## User stories
+
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
