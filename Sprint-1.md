@@ -69,3 +69,5 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  2 hours          | 20/09/2023       | Tutorial videos on Spring Framework and Spring Boot 
+-------------    | -------------    | -------------
+ 1 hours          | 20/09/2023       | Updated pom.xml and added docker-compose.yaml 
