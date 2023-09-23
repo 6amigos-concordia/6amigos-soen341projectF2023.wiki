@@ -25,3 +25,9 @@ Backend Developers: Java, Spring Boot, MongoDB
 * Team status update
 * Had a group discussion about Home Buyer user story which includes which features the group will need. 
 * Insert features for home buyers HERE
+
+### 21st Sept - FrontEnd Team Meeting:(2.5hr)
+* User Stories
+* Task Breakdown for the FrontEnd Team
+* Figma set up
+
