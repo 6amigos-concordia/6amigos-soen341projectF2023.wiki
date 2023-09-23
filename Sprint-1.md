@@ -65,6 +65,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  1 hour          | 17/09/2023       | Updated README.md and Created Wiki pages
  5 hours         | 23/09/2023       | Created back-end folder structure (Controller, Service, Persistence) and implemented first getAllUsers() and saveUser() end points (GET and POST).
+ 15 min          | 23/09/2023       | Created and add meeting minutes wiki page
 
 ### Kaothar Reda
 Duration of Task | Date (dd/mm/yy)  | Description of Task
