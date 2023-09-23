@@ -51,7 +51,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)
+ 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)& update README.md(FrontEnd Approach)
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
