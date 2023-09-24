@@ -24,7 +24,16 @@ Backend Developers: Java, Spring Boot, MongoDB
 ### 21st Sept - Team meeting: (90 minutes)
 * Team status update
 * Had a group discussion about Home Buyer user story which includes which features the group will need. 
-* Insert features for home buyers HERE
+* These features should enhance the user experience for home buyers using your platform.
+1.  Search History Memory: Implement a feature that remembers users' past search queries, making it easier for them to revisit previous searches.
+2.  Broker Contact Information in Nav Bar: Include a convenient contact option in the navigation bar for each property's broker, enabling users to get in touch easily.
+3. Map Integration (Google API): Utilize the Google Maps API to provide interactive maps for property searches, location visualization, and directions.
+4. Favorites: Implement both frontend and backend functionality for users to save their favorite properties. An account should be required to use this feature.
+5. Login Page: Create a login page where users can log in using their username and password to access personalized features and save preferences.
+6. Password Reset: Include a password reset option on the login page to help users recover their accounts if they forget their passwords.
+7. Mortgage Calculator: Integrate a mortgage calculator feature that allows users to estimate mortgage payments 
+8. Filters: Provide filters for refining property searches, including options for filtering by price range, specified location, number of rooms, and backend support for these filters.
+
 
 ### 21st Sept - FrontEnd Team Meeting:(2.5hr)
 * User Stories
