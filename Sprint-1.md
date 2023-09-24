@@ -14,13 +14,15 @@ Give more suggestions for the user, ex: neighbourhoods around the preferred area
 Navigate the user to a page containing properties list of the preferred area.
 Each property listing includes images, prices, details and mortgage calculation. 
 
-**User Story 2:** Save Favourite Listings
+**User Story 2:** Broker Contact Information Update
 
-- User Type: Property Buyer
-- Description: Users can save listings they wish to visit or buy. 
+- User Type: System Administrator
+- Description: System administrators need a simple way to update broker contact information when necessary.
 - Acceptance Criteria:
-Each property could be easily saved in the user’s preferences. 
-User can easily access their saved properties under the Favourites section on the homepage. 
+* System administrators can modify the broker's contact details, such as phone number or email address.
+* Upon submission, the broker's contact information is updated in the system.
+* System administrators receive a confirmation message upon successful update.
+ 
 
 **User Story 3:** Contact the broker/agent of the property
 
