@@ -49,6 +49,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  1 hour          | 21/09/2023       | Updated README.md (Frontend Approach and Technology )
  2,5 hours       | 21/09/2023       | Figma Set-Up and Task Breakdown( Needed Components )
+ 1,5 hours       | 24/09/2023       | Designing the Front-End Prototype in Figma and One user Story
 
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
