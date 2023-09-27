@@ -15,6 +15,7 @@ Navigate the user to a page containing properties list of the preferred area.
 Each property listing includes images, prices, details and mortgage calculation. 
 
 //User story 1 modified by Hawa
+
 **User Story 2:** Broker Contact Information Update
 
 - User Type: System Administrator
