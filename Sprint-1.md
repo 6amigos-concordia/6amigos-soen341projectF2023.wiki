@@ -16,6 +16,8 @@ Homebuyers should be able to view their history on the platform.
 
 A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches.
 
+Home buyers should be able to select a past search and upon selection of that search, the system should populate the search fields with the criteria.
+
 **User Story 2:** Broker Contact Information Update
 
 - User Type: System Administrator
