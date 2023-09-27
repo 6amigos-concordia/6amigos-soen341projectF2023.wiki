@@ -6,15 +6,12 @@
 
 **User Story 1:** Searching for a Property
 
-- User Type: Home buyer
-- Description: The home buyer should be able to revisit his previous searches without reentering the information he wrote before.
-- Acceptance Criteria:(To mofidy)
-The buyer can enter the city or zip code in the search bar.
-Give more suggestions for the user, ex: neighbourhoods around the preferred area.
-Navigate the user to a page containing properties list of the preferred area.
-Each property listing includes images, prices, details and mortgage calculation. 
-
-//User story 1 modified by Hawa
+- User Type: Homebuyer
+- Description: Home buyers should be able to revisit their previous searches without reentering the same information they wrote before.
+- Acceptance Criteria:
+* When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc.
+* Homebuyers should be able to view their history on the platform.
+* A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches.
 
 **User Story 2:** Broker Contact Information Update
 
@@ -51,12 +48,15 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  1 hour          | 21/09/2023       | Updated README.md (Frontend Approach and Technology )
  2,5 hours       | 21/09/2023       | Figma Set-Up and Task Breakdown( Needed Components )
- 1,5 hours       | 24/09/2023       | Designing the Front-End Prototype in Figma and One user Story
+ 1,5 hours       | 24/09/2023       | Designing the Front-End Prototype in Figma and One User Story
 
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 2,5 hour        | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)& update README.md(FrontEnd Approach)
+ 150 min         | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)& update README.md(FrontEnd Approach)
+ 10 min          | 26/09/2023       | Updated version of User Story 1
+ 60 min          | 26/09/2023       | Prototype In Figma
+
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
