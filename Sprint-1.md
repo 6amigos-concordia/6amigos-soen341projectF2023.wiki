@@ -4,7 +4,7 @@
 
 4 user stories backlog for Sprint 1 (4 user stories with exceptional clarity, well-defined acceptance criteria, and realistic priorities.)
 
-**User Story 1:** Searching for a Property
+**User Story 1:** Retaining Property Search History for Homebuyers
 
 - User Type: Homebuyer
 - Description: Home buyers should be able to revisit their previous searches without reentering the same information they wrote before.
