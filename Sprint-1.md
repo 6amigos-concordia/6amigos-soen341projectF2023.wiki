@@ -10,15 +10,16 @@
 - Description: Home buyers should be able to revisit their previous searches without reentering the same information they wrote before.
 - Acceptance Criteria:
 
- * When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc.
- * Homebuyers should be able to view their history on the platform.
- * A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches.
+When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc.
+Homebuyers should be able to view their history on the platform.
+A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches.
 
 **User Story 2:** Broker Contact Information Update
 
 - User Type: System Administrator
 - Description: System administrators need a simple way to update broker contact information when necessary.
 - Acceptance Criteria:
+
 System administrators can modify the broker's contact details, such as phone number or email address.
 Upon submission, the broker's contact information is updated in the system.
 System administrators receive a confirmation message upon successful update.
@@ -29,6 +30,7 @@ System administrators receive a confirmation message upon successful update.
 - User Type: Property Buyer
 - Description: Easy contact with the agent of the listed property for more inquiries and details.
 - Acceptance Criteria:
+
 The “contact agent” option must be available under all of the listed properties.
 When the contact agent button is selected, the user will be able to view the agent’s coordinates to communicate with them.
 In case the agent does not answer the phone call, sending an email option is available.
@@ -38,6 +40,7 @@ In case the agent does not answer the phone call, sending an email option is ava
 - User Type: Property Buyer
 - Description: Viewing the available properties on the map to allow the buyer to view proximity parks, schools, grocery stores and more. 
 - Acceptance Criteria:
+
 The view on map option is available within the search bar.
 Choosing the “show on map option” will allow the user to view the listed properties on the map within their desired area.
 Users can easily navigate through the map. 
