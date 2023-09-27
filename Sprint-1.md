@@ -6,14 +6,15 @@
 
 **User Story 1:** Searching for a Property
 
-- User Type: Property buyer
-- Description: Properties need to be displayed depending on the user’s preferred areas and price ranges.
-- Acceptance Criteria:
+- User Type: Home buyer
+- Description: The home buyer should be able to revisit his previous searches without reentering the information he wrote before.
+- Acceptance Criteria:(To mofidy)
 The buyer can enter the city or zip code in the search bar.
 Give more suggestions for the user, ex: neighbourhoods around the preferred area.
 Navigate the user to a page containing properties list of the preferred area.
 Each property listing includes images, prices, details and mortgage calculation. 
 
+//User story 1 modified by Hawa
 **User Story 2:** Broker Contact Information Update
 
 - User Type: System Administrator
