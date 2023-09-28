@@ -84,6 +84,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  15 min          | 27/09/2023       | Updated version of user story #3
  30 min          | 27/09/2023       | working on website's logo design 
  60 min          | 27/09/2023       | Designing the Mortgage Calculator on figma
+ 240 min         | 28/09/2023       | Coding the mortgage calculator on the calculator page
 
 
 ## Backend Developers
