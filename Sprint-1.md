@@ -41,7 +41,7 @@ The user is notified in case the visit is cancelled or postponed.
   - **View Property Details:** On the dashboard or property listing page, I should be able to click on a specific property listing to view all the property details, photos, and a description.
   - **Update Property Information:** When I navigate to the "Edit Listing" page for my property from the dashboard and make changes to the listing details (e.g., price, description, images), I should be able to save the updated information, and the changes should reflect on the property listing.
   - **Delete a Property Listing:** When I navigate to the "Edit Listing" page for my property from the dashboard and choose to delete it, the property listing should be permanently removed from the website.
-  - When creating and updating the property listing, my information are added in the margin of the property information so other broker or homebuyer can contact me.
+  - When creating and updating the property listing, my information are added to the property information so other brokers or homebuyers can contact me.
 
 
 **User Story 5: Managing Brokers**
