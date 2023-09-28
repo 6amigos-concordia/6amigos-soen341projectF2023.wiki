@@ -45,6 +45,19 @@ Its the broker's responsibility to update the client with any change.
   - **Delete a Property Listing:** When I navigate to the "Edit Listing" page for my property from the dashboard and choose to delete it, the property listing should be permanently removed from the website.
   - **When creating and updating the property listing, I can tag the broker that will be selling my property.
 
+**User Story 5: Managing Brokers **
+
+**Title:** As a system admin, I want to be able to create new broker information, view my profile details, update my profile information and delete broker information and profiles. 
+
+**Acceptance Criteria:**
+- - When I log in to my account as a system admin,
+- I should have access to a dashboard where I can:
+  - **Create a New Broker Profile:** When I navigate to the "Add Broker" page and fill out the required broker details (including name, date of birth, education information, and real estate experience), I should be able to submit the broker information, and it should be visible to potential buyers on the website.
+  - **View Broker Information:** On the dashboard, I should be able to click on specific broker information to view all the broker information on one page.
+  - **Update Broker Details:** When I navigate to the "Edit Broker" page for my property from the dashboard and make changes to the broker details (including name, date of birth, education information, and real estate experiences), I should be able to save the updated information, and the changes should reflect on the broker information.
+  - **Delete a Broker:** When I navigate to the "Delete Broker" page from the dashboard and choose to delete it, the broker details should be permanently removed from the website.
+ - When creating and updating a broker profile, I can tag the broker that will be selling a specific property.
+
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 Duration of Task | Date (dd/mm/yy)  | Description of Task
@@ -76,6 +89,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
 1 hour           | 14/09/2023       | Created Github repository and added collaborators.
 1 hour           | 17/09/2023       | Learned about Spring Boot, and created server-side infrastructure.
+
 ### Khanh Huy Nguyen
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
