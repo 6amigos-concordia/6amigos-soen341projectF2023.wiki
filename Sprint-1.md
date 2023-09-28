@@ -32,6 +32,7 @@ The user is notified in case the visit is cancelled or postponed.
 
 
 **User Story 4: Managing Property Listings**
+
 **Title:** As a broker, I want to manage my clients property (homeowners) on the website, including creating new listings, viewing details, updating information, and deleting listings.
 
 **Acceptance Criteria:**
