@@ -92,3 +92,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  1 hour           | 20/09/2023       | Training by viewing tutorial videos on Mangodb on youtube
  3 hours          | 21/09/2023       | Connecting to mangodb: Updated pom.xml, added docker-compose.yaml and updated application properties file 
  30 min          | 28/09/2023       | User story 4 
+
+## Sprint Planning
+Name of Task | Estimate  | Description of Task
+-------------    | -------------    | -------------
