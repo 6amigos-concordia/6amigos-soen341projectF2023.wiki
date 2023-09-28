@@ -45,7 +45,7 @@ Its the broker's responsibility to update the client with any change.
   - **When creating and updating the property listing, my information are added in the margin of the property information so other broker or homebuyer can contact me.
 
 
-**User Story 5: Managing Brokers **
+**User Story 5: Managing Brokers**
 
 **Title:** As a system admin, I want to be able to create new broker information, view my profile details, update my profile information and delete broker information and profiles. 
 
