@@ -1,5 +1,3 @@
-## Tasks
-## Backlogs
 ## User stories
 
 4 user stories backlog for Sprint 1 (4 user stories with exceptional clarity, well-defined acceptance criteria, and realistic priorities.)
@@ -93,6 +91,8 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  3 hours          | 21/09/2023       | Connecting to mangodb: Updated pom.xml, added docker-compose.yaml and updated application properties file 
  30 min          | 28/09/2023       | User story 4 
 
+## Tasks breakdown
+## Backlogs
 ## Sprint Planning
 Name of Task | Estimate  | Description of Task
 -------------    | -------------    | -------------
