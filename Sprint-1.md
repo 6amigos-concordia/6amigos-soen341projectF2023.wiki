@@ -7,7 +7,7 @@
 - User Type: Homebuyer
 - Description: Home buyers should be able to search for the properties based on the criteria's such as the price, the number of rooms/bathrooms, the location, the property area, etc.
 - Acceptance Criteria:
-the user will easily access the different criteria under the search tool and the preferences are saved for future searches (in the history). 
+the user will easily access the different criteria under the search tool and the search criteria should be saved for future searches (in the history). 
 
 **User Story 2:** Broker Contact Information Update
 
@@ -109,6 +109,9 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  30 min          | 28/09/2023       | User story 4 
 
 ## Tasks breakdown
+Task 1: Implement search bar: City name, street name. 
+Filters: Number of bedrooms, bathrooms, price.
+
 ## Backlogs
 ## Sprint Planning
 Name of Task | Estimate  | Description of Task
