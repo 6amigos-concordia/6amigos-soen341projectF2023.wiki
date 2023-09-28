@@ -9,18 +9,8 @@
 - Acceptance Criteria:
 the user will easily access the different criteria under the search tool and the search criteria should be saved for future searches (in the history). 
 
-**User Story 2:** Broker Contact Information Update
 
-- User Type: System Administrator
-- Description: System administrators need a simple way to update broker contact information when necessary.
-- Acceptance Criteria:
-
-System administrators can modify the broker's contact details, such as phone number or email address.
-Upon submission, the broker's contact information is updated in the system.
-System administrators receive a confirmation message upon successful update.
- 
-
-**User Story 3:** Requesting visits 
+**User Story 2:** Requesting visits 
 
 - User Type: Broker, homebuyer and home renter 
 - Description: Easy contact with the home owners to request visits 
@@ -31,7 +21,7 @@ The user is notified in case the visit is cancelled or postponed.
  
 
 
-**User Story 4: Managing Property Listings**
+**User Story 3: Managing Property Listings**
 - User Type: Broker
 - Desciption: As a broker, I want to manage my clients (homeowners) property on the website, including creating new listings, viewing details, updating information, and deleting listings.
 
@@ -45,7 +35,7 @@ The user is notified in case the visit is cancelled or postponed.
   - When creating and updating the property listing, my information are added to the property information so other brokers or homebuyers can contact me.
 
 
-**User Story 5: Managing Brokers**
+**User Story 4: Managing Brokers**
 
 **Title:** As a system admin, I want to be able to create new broker information, view my profile details, update my profile information and delete broker information and profiles. 
 
