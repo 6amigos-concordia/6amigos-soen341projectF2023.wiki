@@ -45,9 +45,7 @@ Its the broker's responsibility to update the client with any change.
   - **View Property Details:** On the dashboard or property listing page, I should be able to click on a specific property listing to view all the property details, photos, and a description.
   - **Update Property Information:** When I navigate to the "Edit Listing" page for my property from the dashboard and make changes to the listing details (e.g., price, description, images), I should be able to save the updated information, and the changes should reflect on the property listing.
   - **Delete a Property Listing:** When I navigate to the "Edit Listing" page for my property from the dashboard and choose to delete it, the property listing should be permanently removed from the website.
-
-This user story covers the complete process of managing property listings on the real estate website, providing property owners with the ability to create, view, update, and delete their listings.
-
+  - **When creating and updating the property listing, I can tag the broker that will be selling my property.
 
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
@@ -90,6 +88,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 ### Kaothar Reda
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 2 hours          | 20/09/2023       | Tutorial videos on Spring Framework and Spring Boot on youtube
- 1 hour           | 20/09/2023       | Tutorial videos on Mangodb on youtube
+ 2 hours          | 20/09/2023       | Training by viewing tutorial videos on Spring Framework and Spring Boot on youtube
+ 1 hour           | 20/09/2023       | Training by viewing tutorial videos on Mangodb on youtube
  3 hours          | 21/09/2023       | Connecting to mangodb: Updated pom.xml, added docker-compose.yaml and updated application properties file 
+ 30 min          | 28/09/2023       | User story 4 
