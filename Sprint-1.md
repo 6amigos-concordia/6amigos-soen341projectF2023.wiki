@@ -84,5 +84,6 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 ### Kaothar Reda
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 2 hours          | 20/09/2023       | Tutorial videos on Spring Framework and Spring Boot 
+ 2 hours          | 20/09/2023       | Tutorial videos on Spring Framework and Spring Boot on youtube
+ 1 hour           | 20/09/2023       | Tutorial videos on Mangodb on youtube
  3 hours          | 21/09/2023       | Connecting to mangodb: Updated pom.xml, added docker-compose.yaml and updated application properties file 
