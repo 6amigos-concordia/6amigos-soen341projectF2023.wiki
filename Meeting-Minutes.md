@@ -35,7 +35,7 @@ Backend Developers: Java, Spring Boot, MongoDB
 8. Filters: Provide filters for refining property searches, including options for filtering by price range, specified location, number of rooms, and backend support for these filters.
 
 
-### 21st Sept - FrontEnd Team Meeting:(2.5hr)
+### 21st Sept - FrontEnd Team Meeting:(150min)
 * User Stories
 * Task Breakdown for the FrontEnd Team
 * Figma set up
