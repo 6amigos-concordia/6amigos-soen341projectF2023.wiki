@@ -61,7 +61,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
  150 min         | 21/09/2023       | Task breakdown(What we need to do) & Research(React.js)& update README.md(FrontEnd Approach)
  10 min          | 26/09/2023       | Updated version of User Story 1
- 60 min          | 26/09/2023       | Prototype In Figma
+ 120 min         | 26/09/2023       | Making the featured properties page in Figma responsive
 
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
