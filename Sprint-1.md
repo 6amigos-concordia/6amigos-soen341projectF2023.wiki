@@ -32,8 +32,7 @@ Its the broker's responsibility to update the client with any change.
 
 
 **User Story 4: Managing Property Listings**
-
-**Title:** As a property owner, I want to manage my property listings on the website, including creating new listings, viewing details, updating information, and deleting listings.
+**Title:** As a broker, I want to manage my clients property (homeowners) on the website, including creating new listings, viewing details, updating information, and deleting listings.
 
 **Acceptance Criteria:**
 
