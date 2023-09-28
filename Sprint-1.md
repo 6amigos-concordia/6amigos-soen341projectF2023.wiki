@@ -9,14 +9,7 @@
 - User Type: Homebuyer
 - Description: Home buyers should be able to revisit their previous searches without reentering the same information they wrote before.
 - Acceptance Criteria:
-
-When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc.
-
-Homebuyers should be able to view their history on the platform.
-
-A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches.
-
-Home buyers should be able to select a past search and upon selection of that search, the system should populate the search fields with the criteria.
+When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc. Homebuyers should be able to view their history on the platform. A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches. Home buyers should be able to select a past search and upon selection of that search, the system should populate the search fields with the criteria.
 
 **User Story 2:** Broker Contact Information Update
 
