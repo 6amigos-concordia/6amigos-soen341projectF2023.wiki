@@ -33,15 +33,20 @@ The broker is notified in case the visit is cancelled or postponed.
 Its the broker's responsibility to update the client with any change. 
 
 
-**User Story 4:** 
+**User Story 4: Managing Property Listings**
 
-- User Type: 
-- Description:  
-- Acceptance Criteria:
+**Title:** As a property owner, I want to manage my property listings on the website, including creating new listings, viewing details, updating information, and deleting listings.
 
-The view on map option is available within the search bar.
-Choosing the “show on map option” will allow the user to view the listed properties on the map within their desired area.
-Users can easily navigate through the map. 
+**Acceptance Criteria:**
+
+- When I log in to my account as a property owner,
+- I should have access to a dashboard where I can:
+  - **Create a New Listing:** When I navigate to the "Add Listing" page and fill out the required property details (e.g., location, price, type, description, and images), I should be able to submit the listing, and it should be visible to potential buyers on the website.
+  - **View Property Details:** On the dashboard or property listing page, I should be able to click on a specific property listing to view all the property details, photos, and a description.
+  - **Update Property Information:** When I navigate to the "Edit Listing" page for my property from the dashboard and make changes to the listing details (e.g., price, description, images), I should be able to save the updated information, and the changes should reflect on the property listing.
+  - **Delete a Property Listing:** When I navigate to the "Edit Listing" page for my property from the dashboard and choose to delete it, the property listing should be permanently removed from the website.
+
+This user story covers the complete process of managing property listings on the real estate website, providing property owners with the ability to create, view, update, and delete their listings.
 
 
 ## Frontend Developers
