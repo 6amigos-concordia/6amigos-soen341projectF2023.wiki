@@ -2,12 +2,12 @@
 
 4 user stories backlog for Sprint 1 (4 user stories with exceptional clarity, well-defined acceptance criteria, and realistic priorities.)
 
-**User Story 1:** Retaining Property Search History for Homebuyers
+**User Story 1:** Searching for properties
 
 - User Type: Homebuyer
-- Description: Home buyers should be able to revisit their previous searches without reentering the same information they wrote before.
+- Description: Home buyers should be able to search for the properties based on the criteria's such as the price, the number of rooms/bathrooms, the location, the property area, etc.
 - Acceptance Criteria:
-When home buyers use the search tool, the system should store the criteria like the location, the number of rooms/bathrooms, the price range, etc. Homebuyers should be able to view their history on the platform. A link with the user's history should be provided on the platform and that link should redirect the user to a page with their past searches. Home buyers should be able to select a past search and upon selection of that search, the system should populate the search fields with the criteria.
+the user will easily access the different criteria under the search tool and the preferences are saved for future searches (in the history). 
 
 **User Story 2:** Broker Contact Information Update
 
@@ -22,13 +22,13 @@ System administrators receive a confirmation message upon successful update.
 
 **User Story 3:** Requesting visits 
 
-- User Type: Broker 
-- Description: Easy contact with the home owners to request visits on behalf of the client
+- User Type: Broker, homebuyer and home renter 
+- Description: Easy contact with the home owners to request visits 
 - Acceptance Criteria:
-The broker can have the property owner information and availabilities through a request by email to plan a visit.
-The visit confirmation is sent to the broker via email/ or updated on the brokers website's calendar. 
-The broker is notified in case the visit is cancelled or postponed.
-Its the broker's responsibility to update the client with any change. 
+The user can have the property owner information and availabilities through a request by email to plan a visit.
+The visit confirmation is sent to the broker via email/ or updated on the calendar. 
+The user is notified in case the visit is cancelled or postponed.
+ 
 
 
 **User Story 4: Managing Property Listings**
