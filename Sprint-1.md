@@ -33,10 +33,10 @@ The broker is notified in case the visit is cancelled or postponed.
 Its the broker's responsibility to update the client with any change. 
 
 
-**User Story 4:** View available properties on map
+**User Story 4:** 
 
-- User Type: Property Buyer
-- Description: Viewing the available properties on the map to allow the buyer to view proximity parks, schools, grocery stores and more. 
+- User Type: 
+- Description:  
 - Acceptance Criteria:
 
 The view on map option is available within the search bar.
