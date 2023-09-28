@@ -29,15 +29,16 @@ Upon submission, the broker's contact information is updated in the system.
 System administrators receive a confirmation message upon successful update.
  
 
-**User Story 3:** Contact the broker/agent of the property
+**User Story 3:** Requesting visits 
 
-- User Type: Property Buyer
-- Description: Easy contact with the agent of the listed property for more inquiries and details.
+- User Type: Broker 
+- Description: Easy contact with the home owners to request visits on behalf of the client
 - Acceptance Criteria:
+The broker can have the property owner information and availabilities through a request by email to plan a visit.
+The visit confirmation is sent to the broker via email/ or updated on the brokers website's calendar. 
+The broker is notified in case the visit is cancelled or postponed.
+Its the broker's responsibility to update the client with any change. 
 
-The “contact agent” option must be available under all of the listed properties.
-When the contact agent button is selected, the user will be able to view the agent’s coordinates to communicate with them.
-In case the agent does not answer the phone call, sending an email option is available.
 
 **User Story 4:** View available properties on map
 
