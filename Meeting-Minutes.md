@@ -40,7 +40,7 @@ Backend Developers: Java, Spring Boot, MongoDB
 * Task Breakdown for the FrontEnd Team
 * Figma set up
 
-### 28st Sept - FrontEnd Team Meeting:(240 minutes)
+### 28st Sept - FrontEnd Team Meeting:(240 min)
 * Task Distribution: After a comprehensive review of the project's requirements, we successfully broke down the larger tasks into manageable sub-tasks. 
 * Collaborative Work: Team members actively assisted one another in addressing challenges, brainstorming solutions, and ensuring that the initial stages of the tasks were set on the right trajectory.
 
