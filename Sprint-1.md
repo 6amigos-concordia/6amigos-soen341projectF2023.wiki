@@ -36,8 +36,7 @@ The user is notified in case the visit is cancelled or postponed.
 
 **Acceptance Criteria:**
 
-- When I log in to my account as a broker,
-- I should have access to a dashboard where I can:
+- When I log in to my account as a broker. I should have access to a dashboard where I can:
   - **Create a New Listing:** When I navigate to the "Add Listing" page and fill out the required property details (e.g., location, price, type, description, renting or selling, and images), I should be able to submit the listing, and it should be visible to either potential buyers or potentiel renters on the website.
   - **View Property Details:** On the dashboard or property listing page, I should be able to click on a specific property listing to view all the property details, photos, and a description.
   - **Update Property Information:** When I navigate to the "Edit Listing" page for my property from the dashboard and make changes to the listing details (e.g., price, description, images), I should be able to save the updated information, and the changes should reflect on the property listing.
