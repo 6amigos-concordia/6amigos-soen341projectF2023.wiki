@@ -67,6 +67,8 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  10 min          | 26/09/2023       | Updated version of User Story 1
  120 min         | 26/09/2023       | Making the featured properties page in Figma responsive
  240 min         | 27/09/2023       | Coding the search bar on the landing page
+ 3 hours          | 28/09/2023       | Coding the search bar and make it functional
+
 
 
 ### Haifaa Janoudi
