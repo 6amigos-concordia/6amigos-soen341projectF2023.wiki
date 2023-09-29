@@ -102,8 +102,14 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  30 min          | 28/09/2023       | User story 4 
 
 ## Tasks breakdown
-Task 1: Implement search bar: City name, street name. 
-Filters: Number of bedrooms, bathrooms, price.
+User Story 1:
+Front end tasks:
+- Implement search bar will accept the following: City name, street name. (string) 
+- Implement filters for the following: Number of bedrooms, bathrooms, price range, districts.
+
+Backend tasks:
+- Implement POST API that accepts: Number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params.
+- Implement GET API that returns all house listings.
 
 ## Backlogs
 ## Sprint Planning
