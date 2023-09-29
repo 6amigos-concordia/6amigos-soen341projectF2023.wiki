@@ -151,6 +151,7 @@ Back end tasks:
 - Implement a PUT endpoint, that updates an existing broker. This endpoint should check to see if the broker exists then update.
 - Implement a Delete endpoint, a broker profile. Delete existing broker, if successfully return success message, if not return error.
 ## Backlogs
+
 ## Sprint Planning
 Name of Task | Estimate  | Description of Task
 -------------    | -------------    | -------------
