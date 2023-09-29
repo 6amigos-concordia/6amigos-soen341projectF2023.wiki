@@ -137,6 +137,19 @@ Back end tasks:
 - Implement a PUT endpoint, that updates an existing property listing. This endpoint should check to see if the property exist then update.
 - Implement a Delete endpoint, a Property Listing. Delete existing listing, if successfully return success message, if not return error.
 
+User Story 4: 
+Front end tasks:
+- Create a dashboard for displaying all the brokers. 
+- Implement button to create new broker. When the button is clicked a form should appear to allow broker details to be entered.
+- On each listing, admin should see broker's name and email address. Implement a 'view more details' button, once clicked this will display all the broker details (company name) and description.
+- Implement edit broker button. This shows a form that allow admins to edit broker info.
+- Implement delete broker button. After delete is successful, this will show a success message.
+
+Back end tasks:
+- Implement a POST endpoint, that creates a new broker profile. This endpoint should check to make sure the broker does not exist already.
+- Implement GET API that returns all brokers.
+- Implement a PUT endpoint, that updates an existing broker. This endpoint should check to see if the broker exists then update.
+- Implement a Delete endpoint, a broker profile. Delete existing broker, if successfully return success message, if not return error.
 ## Backlogs
 ## Sprint Planning
 Name of Task | Estimate  | Description of Task
