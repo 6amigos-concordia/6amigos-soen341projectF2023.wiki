@@ -152,6 +152,33 @@ Back end tasks:
 - Implement a Delete endpoint, a broker profile. Delete existing broker, if successfully return success message, if not return error.
 ## Backlogs
 
-## Sprint Planning
-Name of Task | Estimate  | Description of Task
--------------    | -------------    | -------------
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
+User Story 2: Booking Functionality (Continued) |   |   |   |   |   |  
+Implement Visit Request Form | 5 | Form for visit scheduling with date/time & username | High | Medium | New form creation needed | Front-End Team
+User Story 3: Broker's Listings Dashboard (Continued) |   |   |   |   |   |  
+'View More' & 'Edit' Listing Button | 4 | Toggle details view, edit form display | High | Medium | Integrate with backend for data | Front-End Team
+Implement Delete Listing Button | 4 | Delete button with confirmation & success message | High | Low | User needs to confirm deletion | Front-End Team
+User Story 4: Admin's Broker Dashboard |   |   |   |   |   |  
+Create Broker Dashboard | 8 | Display all brokers | Medium | High | New dashboard creation | Front-End Team
+'New Broker' Button & Form | 6 | Button opens new broker form | Medium | Medium | New form creation & validations | Front-End Team
+'View More' & 'Edit' Broker Button | 4 | Toggle details view, edit form display | Medium | Medium | Needs integration with backend for data | Front-End Team
+Implement Delete Broker Button | 4 | Delete button with confirmation & success message | Medium | Low | User needs to confirm deletion | Front-End Team
+
+
+## Sprint 2 Planning
+
+
+
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
+User Story 1: Search Functionality |   |   |   |   |   |  
+Implement Search Bar | 5 | Add search bar for city, street name | High | Medium | Critical for user experience | Front-End Team
+Implement Filters | 8 | Filters for bedroom, bathroom, price, district | High | High | Complex filters, may need more than one sprint | Front-End Team
+User Story 2: Booking Functionality |   |   |   |   |   |  
+Display 'Book Appointment' Button | 3 | Button under each house listing | High | Low | Straightforward button addition | Front-End Team
+Implement Cancel Reservations Button | 4 | Button available for multiple user types | Medium | Medium | Requires permissions handling | Front-End Team
+User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
+Create Broker's Listings Dashboard | 8 | Display all broker house listings | High | High | Central hub for broker tasks | Front-End Team
+'New Listing' Button & Form | 6 | Button opens new listing form | Medium | Medium | New form creation & validations | Front-End Team
+
