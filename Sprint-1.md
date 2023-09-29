@@ -117,12 +117,25 @@ Front end tasks:
 - Implement a form to request visit for a particular home. The form should allow the user to input date/time of the visit. Each visit should be associated with a username.
 - Button to cancel reservations will be available for homebuyer, renter and broker.
 
-Backe end tasks:
+Back end tasks:
 - Implement POST API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully.
 - Implement POST API to cancel appointment with a particular house. It should accept: appointment id, username.
 - Find out how to send email reminders.
 - 24 hours before the visit, send an email to remind the visitor.
 
+User Story 3: 
+Front end tasks:
+- Create a dashboard for displaying all the broker's house listings. 
+- Implement button to create new listing. When the button is clicked a form should appear to allow listing details to be entered.
+- On each listing, broker should see address and listing price. Implement a 'view more details' button, once clicked this will display all the property details and description.
+- Implement edit listing button. This shows a form that allow brokers to edit listing info.
+- Implement delete listing button. After delete is successful, this will show a success message.
+
+Back end tasks:
+- Implement a POST endpoint, that creates a new property listing. This endpoint should check to make sure the property does not exist already.
+- Implement GET API that returns all house listings.
+- Implement a PUT endpoint, that updates an existing property listing. This endpoint should check to see if the property exist then update.
+- Implement a Delete endpoint, a Property Listing. Delete existing listing, if successfully return success message, if not return error.
 
 ## Backlogs
 ## Sprint Planning
