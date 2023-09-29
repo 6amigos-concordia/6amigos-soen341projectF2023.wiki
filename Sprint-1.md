@@ -111,6 +111,19 @@ Backend tasks:
 - Implement POST API that accepts: Number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params.
 - Implement GET API that returns all house listings.
 
+User Story 2:
+Front end tasks:
+- Under each house, display a button to book an appointment. This button will open a form.
+- Implement a form to request visit for a particular home. The form should allow the user to input date/time of the visit. Each visit should be associated with a username.
+- Button to cancel reservations will be available for homebuyer, renter and broker.
+
+Backe end tasks:
+- Implement POST API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully.
+- Implement POST API to cancel appointment with a particular house. It should accept: appointment id, username.
+- Find out how to send email reminders.
+- 24 hours before the visit, send an email to remind the visitor.
+
+
 ## Backlogs
 ## Sprint Planning
 Name of Task | Estimate  | Description of Task
