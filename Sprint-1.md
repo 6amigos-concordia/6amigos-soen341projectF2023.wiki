@@ -15,7 +15,7 @@ the user will easily access the different criteria under the search tool and the
 - User Type: Broker, homebuyer and home renter 
 - Description: Easy contact with the home owners to request visits 
 - Acceptance Criteria:
-The user can have the property owner information and availabilities through a request by email to plan a visit.
+
 The visit confirmation is sent to the broker via email/ or updated on the calendar. 
 The user is notified in case the visit is cancelled or postponed.
  
