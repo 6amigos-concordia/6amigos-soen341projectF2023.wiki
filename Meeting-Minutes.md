@@ -21,7 +21,7 @@ Backend Developers: Java, Spring Boot, MongoDB
 2. Code Organization
 3. Best Practices
 
-### 21st Sept - Team meeting: (90 minutes)
+### 21st Sept - Full Team meeting: (90 minutes)
 * Team status update
 * Had a group discussion about Home Buyer user story which includes which features the group will need. 
 * These features should enhance the user experience for home buyers using your platform.
@@ -40,10 +40,14 @@ Backend Developers: Java, Spring Boot, MongoDB
 * Task Breakdown for the FrontEnd Team
 * Figma set up
 
-### 28st Sept - FrontEnd Team Meeting:(240 min)
+### 28th Sept - FrontEnd Team Meeting:(240 min)
 * Task Distribution: After a comprehensive review of the project's requirements, we successfully broke down the larger tasks into manageable sub-tasks. 
 * Collaborative Work: Team members actively assisted one another in addressing challenges, brainstorming solutions, and ensuring that the initial stages of the tasks were set on the right trajectory.
 
 
 We concluded the session by consolidating our action items, setting individual milestones, and establishing timelines for task completion.
+
+### 29th Sept - Full Team Meeting:(120 min)
+* Tasks breakdown for 4 user stories.
+* Assign tasks to front-end or back-end team.
 
