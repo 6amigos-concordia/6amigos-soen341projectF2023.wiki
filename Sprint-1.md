@@ -52,10 +52,12 @@ The user is notified in case the visit is cancelled or postponed.
 ### Zineb Alaoui Aziz (UI Lead)
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 1 hour          | 21/09/2023       | Updated README.md (Frontend Approach and Technology )
+60 minutes       | 21/09/2023       | Updated README.md (Frontend Approach and Technology )
  2,5 hours       | 21/09/2023       | Figma Set-Up and Task Breakdown( Needed Components )
  1,5 hours       | 24/09/2023       | Designing the Front-End Prototype in Figma and One User Story
  3 hours         | 26/09/2023       | Making the landing page responsive in Figma
+ 4 hours         | 28/09/2023       | Coding the landing page and making it responsive
+
 
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
