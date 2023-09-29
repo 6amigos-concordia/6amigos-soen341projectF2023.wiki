@@ -185,3 +185,18 @@ User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
 Create Broker's Listings Dashboard | 8 | Display all broker house listings | High | High | Central hub for broker tasks | Front-End Team
 'New Listing' Button & Form | 6 | Button opens new listing form | Medium | Medium | New form creation & validations | Front-End Team
 
+
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
+User Story 1: Search Functionality |   |   |   |   |   |  
+Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Back-End Team
+Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Back-End Team
+User Story 2: Booking Functionality |   |   |   |   |   |  
+Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Back-End Team
+Implement appointments' cancel | 3 | POST API to cancel appointment with a particular house. It should accept: appointment id, username.  | Medium | Medium | Straight forward API that just deletes existing appointment id | Back-End Team
+Find out how to send email reminders to users | 6 | Find out how to send emails to remind users of their appointment 24 hours before hand  | Medium | High | There are unknown about how to implement this feature | Back-End Team
+User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
+Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Back-End Team
+Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Back-End Team
+Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Back-End Team
+Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Back-End Team
