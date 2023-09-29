@@ -57,6 +57,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
  1,5 hours       | 24/09/2023       | Designing the Front-End Prototype in Figma and One User Story
  3 hours         | 26/09/2023       | Making the landing page responsive in Figma
  4 hours         | 28/09/2023       | Coding the landing page and making it responsive
+3 hours          | 28/09/2023       | Coding the highlighted Listing page and Sprint Planning and backlogs
 
 
 ### Hawa-Afnane Said
