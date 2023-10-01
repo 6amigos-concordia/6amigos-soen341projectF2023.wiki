@@ -43,5 +43,11 @@ address | details: Description, #bedrooms, #bathrooms| Appointment-id (Array of 
 }
 
 ### Jainam Shah
+
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
+User Story 1: Search Functionality |   |   |   |   |   |  
+Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Back-End Team
+Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Back-End Team
 ### Khanh Huy Nguyen
 ### Kaothar Reda
