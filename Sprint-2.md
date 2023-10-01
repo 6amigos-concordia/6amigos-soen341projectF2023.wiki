@@ -1,4 +1,8 @@
 ## Tasks
+User Story/Task Title | Story Points | Assignee
+-- | -- | -- 
+BACK-END User Story 1 (Search Functionality)  | 10 | Jainam Shah
+
 ## Backlogs
 ## User stories
 ## Frontend Developers
