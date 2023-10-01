@@ -51,3 +51,7 @@ We concluded the session by consolidating our action items, setting individual m
 * Tasks breakdown for 4 user stories.
 * Assign tasks to front-end or back-end team.
 
+### 1st Oct - BackEnd Team Meeting:(30 min)
+* BackEnd database and hashtable design.
+* Assign tasks to back-end team members.
+
