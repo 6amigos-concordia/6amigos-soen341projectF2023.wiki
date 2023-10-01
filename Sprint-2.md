@@ -2,6 +2,7 @@
 User Story/Task Title | Story Points | Assignee
 -- | -- | -- 
 BACK-END User Story 1 (Search Functionality)  | 10 | Jainam Shah
+BACK-END User Story 3 (Broker's Listings CRUD) | 16 | Khanh Huy Nguyen
 
 ## Backlogs
 ## User stories
@@ -54,4 +55,10 @@ User Story 1: Search Functionality |   |   |   |   |   |  
 Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Back-End Team
 Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Back-End Team
 ### Khanh Huy Nguyen
+
+User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
+Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Back-End Team
+Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Back-End Team
+Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Back-End Team
+Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Back-End Team
 ### Kaothar Reda
