@@ -56,6 +56,8 @@ Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms
 Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Back-End Team
 ### Khanh Huy Nguyen
 
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
 Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Back-End Team
 Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Back-End Team
