@@ -20,10 +20,12 @@ Mongodb: There are supported methods already.
 
 Log-in 
 Hashtable: O(1)
+```json
 username | password | role (homebuyer, renter, broker, admin)
 username and password => if matches => return role
 Jainam | 123 | admin
 Huy | 123| renter
+```
 
 users: `Username | Role (homebuyer, renter, broker, admin) | Appointment-ids (Array of appointment-ids)`
 ```json
