@@ -55,16 +55,16 @@ Property listings: `address | details: Description, #bedrooms, #bathrooms| Appoi
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
 -- | -- | -- | -- | -- | -- | --
 User Story 1: Search Functionality |   |   |   |   |   |  
-Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | 
-Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | 
+Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Not-started
+Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Not-started
 ### Khanh Huy Nguyen
 
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
 -- | -- | -- | -- | -- | -- | --
 Database and HashTable Design | 40 minutes | -- | -- | -- | -- | --
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
-Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | 
-Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | 
-Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | 
-Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | 
+Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Not-started
+Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Not-started
+Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Not-started
+Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Not-started
 ### Kaothar Reda
