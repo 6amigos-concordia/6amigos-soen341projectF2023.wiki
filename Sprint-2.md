@@ -15,27 +15,26 @@ BACK-END User Story 3 (Broker's Listings CRUD) | 16 | Khanh Huy Nguyen
 
 ### Database Design
 Database:
-Hashtable: Have to implement all functions ourselves/
+Hashtable: Have to implement all functions ourselves.
 Mongodb: There are supported methods already.
 
-hashtable: O(1)
+Log-in 
+Hashtable: O(1)
 username | password | role (homebuyer, renter, broker, admin)
 username and password => if matches => return role
-
 Jainam | 123 | admin
 Huy | 123| renter
 
-users:
-Username | Role (homebuyer, renter, broker, admin) | Appointment-ids (Array of appointment-ids)
-
+users: `Username | Role (homebuyer, renter, broker, admin) | Appointment-ids (Array of appointment-ids)`
+```json
 {
 	Username: "string",
 	Role: "string",
 	Appointment-ids: number[]
 }
-
-Property listings:
-address | details: Description, #bedrooms, #bathrooms| Appointment-id (Array of appointment-ids) 
+```
+Property listings: `address | details: Description, #bedrooms, #bathrooms| Appointment-id (Array of appointment-ids) `
+```json
 {
 	address: "string",
 	details: 
@@ -46,6 +45,8 @@ address | details: Description, #bedrooms, #bathrooms| Appointment-id (Array of 
 	}
 	Appointment-ids: number[]
 }
+```
+
 
 ### Jainam Shah
 
