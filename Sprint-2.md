@@ -68,3 +68,7 @@ Implement READ GET API that returns all house listings. | 3 | Returns all house 
 Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Not-started
 Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Not-started
 ### Kaothar Reda
+User Story 2: Booking Functionality |   |   |   |   |   |  
+Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Back-End Team
+Implement appointments' cancel | 3 | POST API to cancel appointment with a particular house. It should accept: appointment id, username.  | Medium | Medium | Straight forward API that just deletes existing appointment id | Back-End Team
+Find out how to send email reminders to users | 6 | Find out how to send emails to remind users of their appointment 24 hours before hand  | Medium | High | There are unknown about how to implement this feature | Back-End Team
