@@ -62,6 +62,7 @@ Implement search GET API | 5 | Returns all house listings. | High | Medium| Need
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
 -- | -- | -- | -- | -- | -- | --
 Database and HashTable Design | 40 minutes | -- | -- | -- | -- | --
+Backend Code Review | 30 minutes | -- | -- | -- | -- | --
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
 Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Not-started
 Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Not-started
