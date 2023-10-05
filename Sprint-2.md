@@ -10,11 +10,17 @@ BACK-END User Story 3 (Broker's Listings CRUD) | 16 | Khanh Huy Nguyen
 ### Zineb Alaoui Aziz (UI Lead)
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
-  120 minutes    | 29/09/2023       | Coded Highlighted Listings
+  120 minutes    | 30/09/2023       | Coded Highlighted Listings
   240 minutes    | 05/10/2023       | Coded Featured Brokers, fixing bugs in Highlighted listings
 
 ### Hawa-Afnane Said
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  120 minutes    | 29/09/2023       | Coded Search Bar
+  240 minutes    | 03/10/2023       | Coded "What sets us apart" page & "Clients review page"(not fully responsive yet)
+
 ### Haifaa Janoudi
+
 
 ## Backend Developers
 
