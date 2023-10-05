@@ -74,7 +74,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
- 120 hours       | 21/09/2023       | user stories backlog for sprint #1 and Figma setup 
+ 120 min       | 21/09/2023       | user stories backlog for sprint #1 and Figma setup 
  15 min          | 27/09/2023       | Updated version of user story #3
  30 min          | 27/09/2023       | working on website's logo design 
  60 min          | 27/09/2023       | Designing the Mortgage Calculator on figma
