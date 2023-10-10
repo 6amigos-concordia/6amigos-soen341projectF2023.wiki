@@ -63,26 +63,26 @@ Property listings: `address | details: Description, #bedrooms, #bathrooms| Appoi
 
 ### Jainam Shah
 
-User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
--- | -- | -- | -- | -- | -- | --
+User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)| Time spent so far
+-- | -- | -- | -- | -- | -- | -- | --
 User Story 1: Search Functionality |   |   |   |   |   |  
 Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Not-started
 Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Not-started
 ### Khanh Huy Nguyen
 
-User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
--- | -- | -- | -- | -- | -- | --
+User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
+-- | -- | -- | -- | -- | -- | -- | --
 Database and HashTable Design | 40 minutes | -- | -- | -- | -- | Completed
 Backend Code Review | 30 minutes | -- | -- | -- | -- | Completed
 Project housekeeping | 60 minutes | Created milestones for both sprints. Linked past PRs to milestone "Sprint 1", linked current issues to "Sprint 2". Assign team members to the correct PRs/issues | -- | -- | -- | Completed
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
-Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Not-started
-Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Not-started
+Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | In-progress | 150 minutes
+Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | In-progress
 Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Not-started
 Implement DELETE DELETE API | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Not-started
 ### Kaothar Reda
-User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)
--- | -- | -- | -- | -- | -- | --
+User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)| Time spent so far
+-- | -- | -- | -- | -- | -- | -- | --
 User Story 2: Booking Functionality |   |   |   |   |   |  
 Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Not-started
 Implement appointments' cancel | 3 | POST API to cancel appointment with a particular house. It should accept: appointment id, username.  | Medium | Medium | Straight forward API that just deletes existing appointment id | Not-started
