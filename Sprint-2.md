@@ -76,8 +76,8 @@ Database and HashTable Design | 40 minutes | -- | -- | -- | -- | Completed
 Backend Code Review | 30 minutes | -- | -- | -- | -- | Completed
 Project housekeeping | 60 minutes | Created milestones for both sprints. Linked past PRs to milestone "Sprint 1", linked current issues to "Sprint 2". Assign team members to the correct PRs/issues | -- | -- | -- | Completed
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
-Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | In-progress | 3 hours
-Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | In-progress
+Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Completed | 3 hours
+Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Completed | 2 hours
 Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Not-started
 Implement DELETE DELETE API | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Not-started
 ### Kaothar Reda
