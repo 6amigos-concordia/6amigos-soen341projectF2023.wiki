@@ -8,6 +8,12 @@
 - Description: Home buyers should be able to search for the properties based on the criteria's such as the price, the number of rooms/bathrooms, the location, the property area, etc.
 - Acceptance Criteria:
 the user will easily access the different criteria under the search tool and the search criteria should be saved for future searches (in the history). 
+- Acceptance Flow:
+1- Navigate to the website's homepage.
+2- Locate the search tool on the homepage.
+3- Enter desired criteria (Price range, Property Type, Location).
+4- Click on the 'Search' button.
+5- View properties that match the entered criteria.
 
 
 **User Story 2:** Requesting visits 
@@ -15,11 +21,14 @@ the user will easily access the different criteria under the search tool and the
 - User Type: Broker, homebuyer and home renter 
 - Description: Easy contact with the home owners to request visits 
 - Acceptance Criteria:
-
 The visit confirmation is sent to the broker via email/ or updated on the calendar. 
 The user is notified in case the visit is cancelled or postponed.
- 
-
+- Acceptance Flow:
+1- Navigate to the property listing of interest.
+2- Click on the "Request Visit" button.
+3- Fill out the required details for the visit request.
+4- Submit the visit request.
+5- Check the visit confirmation.
 
 **User Story 3: Managing Property Listings**
 - User Type: Broker
@@ -34,6 +43,19 @@ The user is notified in case the visit is cancelled or postponed.
   - **Delete a Property Listing:** When I navigate to the "Edit Listing" page for my property from the dashboard and choose to delete it, the property listing should be permanently removed from the website.
   - When creating and updating the property listing, my information are added to the property information so other brokers or homebuyers can contact me.
 
+**Acceptance Flow :**
+
+1- Log in to the website with broker credentials.
+2- Access the broker dashboard.
+3- Navigate to the "Add Listing" page.
+4- Fill out required property details and submit.
+5- Verify the listing is visible on the website.
+6- Click on the created listing from the dashboard to view its details.
+7- Navigate to the "Edit Listing" page for the property.
+8- Modify certain details and save.
+9- Confirm the updates are reflected on the website's listing.
+10- Opt to delete the listing from the "Edit Listing" page and confirm its removal from the website.
+11- Confirm broker information is visible on the property listing to allow contacts.
 
 **User Story 4: Managing Brokers**
 
@@ -47,6 +69,20 @@ The user is notified in case the visit is cancelled or postponed.
   - **Update Broker Details:** When I navigate to the "Edit Broker" page for my property from the dashboard and make changes to the broker details (including name, date of birth, education information, and real estate experiences), I should be able to save the updated information, and the changes should reflect on the broker information.
   - **Delete a Broker:** When I navigate to the "Delete Broker" page from the dashboard and choose to delete it, the broker details should be permanently removed from the website.
  - When creating and updating a broker profile, I can tag the broker that will be selling a specific property.
+
+**Acceptance Flow :**
+
+1- Log in to the website with system admin credentials.
+2- Access the system admin dashboard.
+3- Navigate to the "Add Broker" page.
+4- Fill out the required broker details and submit.
+5- Verify the new broker profile is visible on the website.
+6- Click on the created broker profile from the dashboard to view its details.
+7- Navigate to the "Edit Broker" page for the broker.
+8- Modify certain details and save.
+9- Confirm the updates are reflected on the website's broker listing.
+10- Opt to delete the broker from the "Delete Broker" page and confirm its removal from the website.
+
 
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
