@@ -13,6 +13,7 @@ User Story/Task Title | Story Points | Assignee
 -- | -- | -- 
 BACK-END User Story 1 (Search Functionality)  | 10 | Jainam Shah
 BACK-END User Story 3 (Broker's Listings CRUD) | 16 | Khanh Huy Nguyen
+BACK-END User Story 2 (Appointment) | 16 | Kaothar Reda
 
 ## Backlogs
 ## User stories
