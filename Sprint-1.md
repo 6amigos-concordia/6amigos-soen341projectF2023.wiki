@@ -221,6 +221,7 @@ Display 'Book Appointment' Button | 3 | Button under each house listing | High |
 Implement Cancel Reservations Button | 4 | Button available for multiple user types | Medium | Medium | Requires permissions handling | Front-End Team
 User Story 3: 'New Listing' Button & Form |   |   |   |   |   |  
 'New Listing' Button & Form | 6 | Button opens new listing form | Medium | Medium | New form creation & validations | Front-End Team
+Property Page | 6 | The page showing the details of a property | Medium | Medium | New Page created | Front-End Team
 
 
 User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
