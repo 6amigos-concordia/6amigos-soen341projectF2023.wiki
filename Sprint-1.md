@@ -219,7 +219,7 @@ Implement Filters | 8 | Filters for bedroom, bathroom, price, district | High | 
 User Story 2: Booking Functionality |   |   |   |   |   |  
 Display 'Book Appointment' Button | 3 | Button under each house listing | High | Low | Straightforward button addition | Front-End Team
 Implement Cancel Reservations Button | 4 | Button available for multiple user types | Medium | Medium | Requires permissions handling | Front-End Team
-User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
+User Story 3: 'New Listing' Button & Form |   |   |   |   |   |  
 'New Listing' Button & Form | 6 | Button opens new listing form | Medium | Medium | New form creation & validations | Front-End Team
 
 
