@@ -1,4 +1,23 @@
 ## Tasks
+To do list : ( Figma and Code ) 
+Implement Filters
+Page with all the listings
+Page for each listing
+Display 'Book Appointment' Button
+Implement Cancel Reservations Button
+Create Broker's Listings Dashboard
+'New Listing' Button & Form
+To do List : ( Code and Text )
+Acceptance Flow ( Done 30min ) 
+Unit Test ( for mortgage calc done but it doesnt work ) 
+
+User Story/Task Title |Assignee
+-- | -- | -- 
+Display 'Book Appointment' Button  | Haifaa Janoudi
+Implement Filters                 | Hawa-Afnane Said
+Page with all the listings         | Hawa-Afnane Said
+'New Listing' Button & Form        | Zineb Alaoui
+
 User Story/Task Title | Story Points | Assignee
 -- | -- | -- 
 BACK-END User Story 1 (Search Functionality)  | 10 | Jainam Shah
