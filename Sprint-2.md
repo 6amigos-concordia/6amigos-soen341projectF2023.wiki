@@ -12,7 +12,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
   120 minutes    | 29/09/2023       | Coded Highlighted Listings
   240 minutes    | 05/10/2023       | Coded Featured Brokers, fixing bugs in Highlighted listings
-  480 minutes    | 26/10/2023       | Coded the button and addlisting form, coded the Page for each listing, made UI adjustments based on                  |                  | CSS styles, and troubleshooted Parcel build issues encountered during development.
+  480 minutes    | 26/10/2023       | Coded the button and addlisting form, coded the Page for each listing, made UI adjustments based on                  |                                   | CSS styles, and troubleshooted Parcel build issues encountered during development.
 
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
