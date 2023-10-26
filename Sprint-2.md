@@ -20,8 +20,10 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
   240 minutes    | 03/10/2023       | Coded "What sets us apart" page & "Clients review page"(not fully responsive yet)
 
 ### Haifaa Janoudi
-
-
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  240 minutes    | 24/10/2023       | designed from scratch the design for the booking and appointment button
+  180 minutes    | 25/10/2023       | coded the booking an appointment form and make it responsive
 ## Backend Developers
 
 ### Database Design
