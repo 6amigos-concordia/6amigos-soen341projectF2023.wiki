@@ -79,7 +79,7 @@ User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
 Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Completed | 3 hours
 Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Completed | 2 hours
 Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Completed | 4 hours
-Implement DELETE DELETE API | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Not-started | 3 hours
+Implement DELETE DELETE API | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Completed | 3 hours
 ### Kaothar Reda
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)| Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
