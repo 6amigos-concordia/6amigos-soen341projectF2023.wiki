@@ -19,6 +19,8 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
   120 minutes    | 30/09/2023       | Coded Search Bar
   240 minutes    | 03/10/2023       | Coded "What sets us apart" page & "Clients review page"(not fully responsive yet)
+  240 minutes    | 25/10/2023       | Coded the "All the listing" page
+  240 minutes    | 26/10/2023       | Coded the filter button and the form that opens when the button is clicked(doesn't work properly)
 
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
