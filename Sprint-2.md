@@ -90,7 +90,7 @@ User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priori
 -- | -- | -- | -- | -- | -- | -- | --
 Database and HashTable Design | 40 minutes | -- | -- | -- | -- | Completed
 Backend Code Review | 30 minutes | -- | -- | -- | -- | Completed
-Project housekeeping | 60 minutes | Created milestones for both sprints. Linked past PRs to milestone "Sprint 1", linked current issues to "Sprint 2". Assign team members to the correct PRs/issues. Created AT for Brokers' CRUD. | -- | -- | -- | Completed
+Project housekeeping | 120 minutes | Created milestones for both sprints. Linked past PRs to milestone "Sprint 1", linked current issues to "Sprint 2". Assign team members to the correct PRs/issues. Created AT for Brokers' CRUD. | -- | -- | -- | Completed
 User Story 3: Broker's Listings Dashboard |   |   |   |   |   |  
 Implement CREATE POST API | 5 | Creates a new property listing. This endpoint should check to make sure the property does not exist already. | Medium | Medium | Straight forward addition to database | Completed | 3 hours
 Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Completed | 2 hours
