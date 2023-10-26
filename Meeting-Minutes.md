@@ -55,3 +55,5 @@ We concluded the session by consolidating our action items, setting individual m
 * BackEnd database and hashtable design.
 * Assign tasks to back-end team members.
 
+### 16th Oct - Front-End Team Meeting:(30 min)
+* Assign tasks to Front-end team members.
