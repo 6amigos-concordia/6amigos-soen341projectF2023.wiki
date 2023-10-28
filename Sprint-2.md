@@ -101,6 +101,6 @@ Implement DELETE DELETE API | 3 | Delete existing listing, if successfully retur
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)| Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
 User Story 2: Booking Functionality |   |   |   |   |   |  
-Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Started | 1h30
+Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Completed | 3 hours
 Implement appointments' cancel | 3 | POST API to cancel appointment with a particular house. It should accept: appointment id, username.  | Medium | Medium | Straight forward API that just deletes existing appointment id | Not-started
 Find out how to send email reminders to users | 6 | Find out how to send emails to remind users of their appointment 24 hours before hand  | Medium | High | There are unknown about how to implement this feature | Not-started
