@@ -6,6 +6,7 @@ User Story/Task Title |Assignee
 Page for each listing | Zineb Alaoui
 Display 'Book Appointment' Button  | Haifaa Janoudi
 Implement Filters                 | Hawa-Afnane Said
+Implement Search bar              | Hawa-Afnane Said
 Page with all the listings         | Hawa-Afnane Said
 'New Listing' Button & Form        | Zineb Alaoui
 
