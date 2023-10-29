@@ -33,6 +33,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
   240 minutes    | 03/10/2023       | Coded "What sets us apart" page & "Clients review page"(not fully responsive yet)
   240 minutes    | 25/10/2023       | Coded the "All the listing" page
   240 minutes    | 26/10/2023       | Coded the filter button and the form that opens when the button is clicked(doesn't work properly)
+  480 minutes    | 27/10/2023       | Fixed the link issue in the home page, styled the property listing page, made two unit tests, added a navbar component 
 
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
