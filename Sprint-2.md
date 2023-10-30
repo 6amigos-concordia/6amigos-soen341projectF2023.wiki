@@ -19,15 +19,15 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
 ## Backlogs
 ## User stories
 **User Story 5: Search for brokers**
-* User Type: Homebuyer
-* Description: Home buyers should be able to search for the brokers based on the first and last name.
-* Acceptance Criteria: typing broker's last name and first name shall let the user see broker's profile.
-Acceptance Flow: 
-1. Navigate to the website's homepage. 
-2. Locate the search tool on the homepage. 
-3. Enter broker's name (last name, first name)
-4. Click on the 'Search' button. 
-5. View profiles that match the entered criteria.
+  - User Type: Homebuyer
+  - Description: Home buyers should be able to search for the brokers based on the first and last name.
+  - Acceptance Criteria: typing broker's last name and first name shall let the user see broker's profile.
+  - Acceptance Flow: 
+      1. Navigate to the website's homepage. 
+      2. Locate the search tool on the homepage. 
+      3. Enter broker's name (last name, first name)
+      4. Click on the 'Search' button. 
+      5. View profiles that match the entered criteria.
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 Duration of Task | Date (dd/mm/yy)  | Description of Task
