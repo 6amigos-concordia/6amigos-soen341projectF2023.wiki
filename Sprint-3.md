@@ -1,4 +1,15 @@
 ## Tasks
+### User Story 5:
+* Backend:
+  1. Implement API endpoint that accepts broker's name (last name and first name). The API should return broker's profile.
+### User Story 6:
+* Backend:
+  1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
+  2. Notify the broker who is responsible for the property about the offer.
+### User Story 7:
+* Backend:
+  1. Property details should now contain offers that are linked to the property.
+  2. Implement endpoint to handle broker decision on the property (accept/reject)
 ## Backlogs
 User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed)| Assignee
 -- | -- | -- | --
@@ -9,6 +20,40 @@ User Story 1: Search Functionality |   |   |   |  
 Implement search POST API | 5 | PR submitted (Not working) | Jainam Shah
 
 ## User stories
+**User Story 5: Search for brokers**
+  - User Type: Homebuyer
+  - Description: Home buyers should be able to search for the brokers based on the first and last name.
+  - Acceptance Criteria: typing broker's last name and first name shall let the user see broker's profile.
+  - Acceptance Flow: 
+      1. Navigate to the website's homepage. 
+      2. Locate the search tool on the homepage. 
+      3. Enter broker's name (last name, first name)
+      4. Click on the 'Search' button. 
+      5. View profiles that match the entered criteria.
+
+**User Story 6: Submitting an offer to buy a property**
+- User Type: Homebuyer 
+- Description: As a Homebuyer, I want to seamlessly submit offers on properties of interest. This functionality will allow me to express my interest towards a property that I would like to buy.
+-Acceptance Criteria: When viewing a property, there should be a clear option to submit an offer. Once an offer is submitted, the broker managing the property should receive a real-time notification of my proposal. 
+-Acceptance Flow:
+   1. Navigate to the property details page.
+   2. Locate and click on the "Submit Offer" button.
+   3. Fill out the required offer details such as offered price and any personal messages or attachments.
+   4. Submit the offer. The broker receives an instant notification regarding the new offer.
+
+**User Story 7: Offers management (view, accept, reject)**
+  - User Type: Broker
+  - Description: As a Broker, I want to efficiently manage offers submitted by potential buyers or tenants. This functionality will enable me to 
+    review, accept, or reject offers, ensuring a seamless transaction process.
+  - Acceptance Criteria: When a homebuyer favorites a property by clicking on the heart icon, the broker should receive a real-time notification. The 
+    broker can then access the property details, review the offer, and choose to either accept or reject it, ensuring a prompt response to the 
+    homebuyer's interest.
+  - Acceptance Flow:
+     1. Navigate to the website's homepage.
+     2. The homebuyer favorites a property by clicking on the heart icon.
+     3. The broker receives an instant notification indicating the homebuyer's interest.
+     4. The broker accesses the property details and reviews the offer.
+     5. The broker can choose to accept or reject the offer, initiating the transaction process accordingly.
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
@@ -17,4 +62,11 @@ Implement search POST API | 5 | PR submitted (Not working) | Jainam Shah
 ## Backend Developers
 ### Jainam Shah
 ### Khanh Huy Nguyen
+User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
+-- | -- | -- | -- | -- | -- | -- | --
+Wrote user story and tasks breakdown for sprint 3 | 30 minutes | -- | -- | -- | -- | Completed
+Project housekeeping | 60 minutes | Created milestones sprint 3. Linked uncompleted issues to milestone "Sprint 3", linked current issues to "Sprint 3".  | -- | -- | -- | Completed
+User Story 5: Search for brokers |   |   |   |   |   |  
+Implement CREATE POST API | 6 | Accepts broker name (last and first) and return broker's profile | Medium | Medium | Need to coordinate with frontend team to know what they expect from broker's profile | Not-started | --
+
 ### Kaothar Reda
