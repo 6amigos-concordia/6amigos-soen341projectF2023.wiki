@@ -33,11 +33,15 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
   - User Type: Broker
   - Description: As a Broker, I want to efficiently manage offers submitted by potential buyers or tenants. This functionality will enable me to 
     review, accept, or reject offers, ensuring a seamless transaction process.
-  - Acceptance Criteria:
+  - Acceptance Criteria: When a homebuyer favorites a property by clicking on the heart icon, the broker should receive a real-time notification. The 
+    broker can then access the property details, review the offer, and choose to either accept or reject it, ensuring a prompt response to the 
+    homebuyer's interest.
   - Acceptance Flow:
-
-
-
+     1. Navigate to the website's homepage.
+     2. The homebuyer favorites a property by clicking on the heart icon.
+     3. The broker receives an instant notification indicating the homebuyer's interest.
+     4. The broker accesses the property details and reviews the offer.
+     5. The broker can choose to accept or reject the offer, initiating the transaction process accordingly.
 
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
