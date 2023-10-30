@@ -29,6 +29,16 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
       4. Click on the 'Search' button. 
       5. View profiles that match the entered criteria.
 
+**User Story 6: Submitting an offer to buy a property**
+- User Type: Homebuyer 
+- Description: As a Homebuyer, I want to seamlessly submit offers on properties of interest. This functionality will allow me to express my interest towards a property that I would like to buy.
+-Acceptance Criteria: When viewing a property, there should be a clear option to submit an offer. Once an offer is submitted, the broker managing the property should receive a real-time notification of my proposal. 
+-Acceptance Flow:
+1. Navigate to the property details page.
+2. Locate and click on the "Submit Offer" button.
+3. Fill out the required offer details such as offered price and any personal messages or attachments.
+4. Submit the offer. The broker receives an instant notification regarding the new offer.
+
 **User Story 7: Offers management (view, accept, reject)**
   - User Type: Broker
   - Description: As a Broker, I want to efficiently manage offers submitted by potential buyers or tenants. This functionality will enable me to 
