@@ -9,8 +9,8 @@ Implement Filters                 | 8 | Hawa-Afnane Said
 Implement Search bar              | 5 | Hawa-Afnane Said
 Page with all the listings        | | Hawa-Afnane Said
 'New Listing' Button & Form       | 6 | Zineb Alaoui
-"Sign up" page       |  | Zineb Alaoui
-"Login" page       |  | Zineb Alaoui
+"Sign up" page       | 5 | Zineb Alaoui
+"Login" page       | 5 | Zineb Alaoui
 Broker dashboard |  | Haifaa Janoudi
 
 
