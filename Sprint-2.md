@@ -29,9 +29,10 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
       4. Click on the 'Search' button. 
       5. View profiles that match the entered criteria.
 
-**User Story 6:Offers management (view, accept, reject)**
-  - User Type:
-  - Description:
+**User Story 7: Offers management (view, accept, reject)**
+  - User Type: Broker
+  - Description: As a Broker, I want to efficiently manage offers submitted by potential buyers or tenants. This functionality will enable me to 
+    review, accept, or reject offers, ensuring a seamless transaction process.
   - Acceptance Criteria:
   - Acceptance Flow:
 
