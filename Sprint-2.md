@@ -1,14 +1,14 @@
 ## Tasks
 
 
-User Story/Task Title |Assignee
--- | -- 
-Page for each listing | Zineb Alaoui
-Display 'Book Appointment' Button  | Haifaa Janoudi
-Implement Filters                 | Hawa-Afnane Said
-Implement Search bar              | Hawa-Afnane Said
-Page with all the listings         | Hawa-Afnane Said
-'New Listing' Button & Form        | Zineb Alaoui
+User Story/Task Title |Story Points| Assignee
+-- | -- | --
+Page for each listing | 6 | Zineb Alaoui
+Display 'Book Appointment' Button  | 3 | Haifaa Janoudi
+Implement Filters                 | 8 | Hawa-Afnane Said
+Implement Search bar              | 5 | Hawa-Afnane Said
+Page with all the listings        | | Hawa-Afnane Said
+'New Listing' Button & Form       | 6 | Zineb Alaoui
 
 User Story/Task Title | Story Points | Assignee
 -- | -- | -- 
