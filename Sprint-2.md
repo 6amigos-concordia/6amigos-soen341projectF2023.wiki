@@ -29,7 +29,7 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
       4. Click on the 'Search' button. 
       5. View profiles that match the entered criteria.
 
-**User Story:Offers management (view, accept, reject)**
+**User Story 6:Offers management (view, accept, reject)**
   - User Type:
   - Description:
   - Acceptance Criteria:
