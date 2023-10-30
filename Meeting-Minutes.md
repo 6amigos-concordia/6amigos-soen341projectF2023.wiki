@@ -96,3 +96,39 @@ Task Assignments:
 - Haifaa Janoudi: Implement the "Book an Appointment" button & "Cancel an appointment" button, Implement the Broker's dashboard
 - Zineb Alaloui: Code the page for each listing, Code the "Log In" & "Sign Up" page, Implement the "New Listing" form and button
 
+### 26th Oct - Front-End Team Meeting:
+
+Duration: 60 minutes
+
+Agenda:
+- Review of Task Progress and Identification of Assistance Needs
+
+Attendees:
+- Zineb Alaoui
+- Hawa-Afnane Said
+- Haifaa Janoudi
+
+Summary:
+- The Frontend Team convened on 26th October, from 16:30 to 17:30, for a comprehensive review of the tasks assigned during the previous meeting. The primary goal was to monitor progress, pinpoint any challenges, and determine if any team members required additional support to ensure timely completion.
+
+Progress Report:
+Hawa-Afnane Said:
+* Successfully implemented the Search Bar.
+* Progressed on the Filters.
+* Currently coding the page with all the listings. Anticipates completion by the end of this week.
+
+Haifaa Janoudi:
+* "Book an Appointment" button is fully functional.
+* "Cancel an Appointment" button is done.
+* Broker's dashboard is designed but not yet implemented
+
+Zineb Alaoui:
+* The listing page has been coded and integrated.
+* "Log In" and "Sign Up" forms are complete.
+* The "New Listing" form and button are in the design phase, with implementation planned for the coming week-end.
+* 
+Assistance and Concerns:
+* Hawa-Afnane Said mentioned needing some assistance on the Filters.
+* Haifaa Janoudi requested feedback on the user interface of the Broker's dashboard.
+* Zineb Alaloui felt on track but highlighted the need for a quick team brainstorming session for the "New Listing" form's layout.
+
