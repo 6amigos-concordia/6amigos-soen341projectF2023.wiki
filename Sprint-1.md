@@ -238,26 +238,3 @@ Implement CREATE POST API | 5 | Creates a new property listing. This endpoint sh
 Implement READ GET API that returns all house listings. | 3 | Returns all house listings. | Medium | Medium | Straight forward data return from database | Back-End Team
 Implement UPDATE PUT API | 5 | Updates an existing property listing. This endpoint should check to see if the property exist then update. | Medium | Medium | Straight forward update endpoint | Back-End Team
 Implement DELETE DELETE API that returns all house listings. | 3 | Delete existing listing, if successfully return success message, if not return error. | Medium | Medium | Straight forward delete from database | Back-End Team
-## Tasks breakdown
-User Story 5:
-Frontend:
-1. Implement a search bar that let users search for brokers.
-Backend:
-1. Implement API endpoint that accepts broker's name (last name and first name). The API should return broker's profile.
-
-User Story 6:
-Frontend:
-1. Implement a 'submit offer' button
-2. Implement `offer` form which user can fill in offer details. Include price, personal messages.
-
-Backend:
-1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
-2. Notify the broker who is responsible for the property about the offer.
-
-User Story 7:
-Frontend:
-1. Implement a 'favorite' button which has a 'heart' icon.
-
-Backend:
-1. Property details should now contain offers that are linked to the property.
-2. Implement endpoint to handle broker decision on the property (accept/reject)
