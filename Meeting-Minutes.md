@@ -70,7 +70,7 @@ Attendees:
 - Jainam Shah
 
 Summary:
-On the 9th of October, a productive Discord meeting was held with attendees from both the Frontend and Backend teams. The meeting, which took place from 13:00 to 14:15, centered on the following agenda items
+- On the 9th of October, a productive Discord meeting was held with attendees from both the Frontend and Backend teams. The meeting, which took place from 13:00 to 14:15, centered on the following agenda items
 
 - Acceptance Flow Discussion
 - Unit Testing in React
@@ -81,7 +81,7 @@ On the 9th of October, a productive Discord meeting was held with attendees from
 Duration: 30 minutes
 
 Agenda:
-*Task Assignment for Frontend Team Members by the UI Lead, Zineb Alaoui
+- Task Assignment for Frontend Team Members by the UI Lead, Zineb Alaoui
 
 Attendees:
 - Zineb Alaoui
@@ -89,7 +89,7 @@ Attendees:
 - Haifaa Janoudi
 
 Summary:
-In the succinct and focused Frontend Team Meeting on 16th October, which took place from 18:30 to 19:00 the following tasks were efficiently assigned to team members:
+- In the succinct and focused Frontend Team Meeting on 16th October, which took place from 18:30 to 19:00 the following tasks were efficiently assigned to team members:
 
 Task Assignments:
 Hawa-Afnane Said: Implementation of the Search Bar, Implementation of the Filters & Code the page with all the listings
