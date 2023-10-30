@@ -152,3 +152,26 @@ User Story 2: Booking Functionality |   |   |   |   |   |  
 Implement appointments' POST API | 5 | API to make an appointment with a particular house. It should accept: date/time of visit, username. It returns the appointment-id if successfully. | High | Medium| Need to be able to send an email by using info from this API | Completed | 3 hours
 Implement appointments' cancel | 3 | POST API to cancel appointment with a particular house. It should accept: appointment id, username.  | Medium | Medium | Straight forward API that just deletes existing appointment id | Not-started
 Find out how to send email reminders to users | 6 | Find out how to send emails to remind users of their appointment 24 hours before hand  | Medium | High | There are unknown about how to implement this feature | Not-started
+## Tasks breakdown
+User Story 5:
+* Frontend:
+  1. Implement a search bar that let users search for brokers.
+* Backend:
+  1. Implement API endpoint that accepts broker's name (last name and first name). The API should return broker's profile.
+
+User Story 6:
+* Frontend:
+  1. Implement a 'submit offer' button
+  2. Implement `offer` form which user can fill in offer details. Include price, personal messages.
+
+* Backend:
+  1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
+  2. Notify the broker who is responsible for the property about the offer.
+
+User Story 7:
+* Frontend:
+  1. Implement a 'favorite' button which has a 'heart' icon.
+
+* Backend:
+  1. Property details should now contain offers that are linked to the property.
+  2. Implement endpoint to handle broker decision on the property (accept/reject)
