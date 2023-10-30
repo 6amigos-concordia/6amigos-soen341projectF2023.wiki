@@ -6,7 +6,6 @@ Frontend Developers: ReactJs, JavaScript, Figma
 2.	Hawa-Afnane Said
 3.	Haifaa Janoudi
 
-
 Backend Developers: Java, Spring Boot, MongoDB
 1.	Jainam Shah
 2.	Khanh Huy Nguyen (Back-end Lead)
@@ -49,11 +48,51 @@ We concluded the session by consolidating our action items, setting individual m
 
 ### 29th Sept - Full Team Meeting:(120 min)
 * Tasks breakdown for 4 user stories.
-* Assign tasks to front-end or back-end team.
+* Assign tasks to the front-end or back-end team.
 
 ### 1st Oct - BackEnd Team Meeting:(30 min)
 * BackEnd database and hashtable design.
 * Assign tasks to back-end team members.
 
-### 16th Oct - Front-End Team Meeting:(30 min)
-* Assign tasks to Front-end team members.
+### 9th Oct - FrontEnd Team & BackEnd Team Meeting:
+
+Duration: 75 minutes
+
+Agenda:
+- Acceptance Flow
+- Unit testing in React
+
+Attendees:
+- Khanh Huy Nguyen
+- Zineb Alaoui
+- Hawa-Afnane Said
+- Haifaa Janoudi
+- Jainam Shah
+
+Summary:
+On the 9th of October, a productive Discord meeting was held with attendees from both the Frontend and Backend teams. The meeting, which took place from 13:00 to 14:15, centered on the following agenda items
+
+- Acceptance Flow Discussion
+- Unit Testing in React
+
+
+### 16th Oct - Front-End Team Meeting:
+
+Duration: 30 minutes
+
+Agenda:
+*Task Assignment for Frontend Team Members by the UI Lead, Zineb Alaoui
+
+Attendees:
+- Zineb Alaoui
+- Hawa-Afnane Said
+- Haifaa Janoudi
+
+Summary:
+In the succinct and focused Frontend Team Meeting on 16th October, which took place from 18:30 to 19:00 the following tasks were efficiently assigned to team members:
+
+Task Assignments:
+Hawa-Afnane Said: Implementation of the Search Bar, Implementation of the Filters & Code the page with all the listings
+Haifaa Janoudi: Implement the "Book an Appointment" button & "Cancel an appointment" button, Implement the Broker's dashboard
+Zineb Alaloui: Code the page for each listing, Code the "Log In" & "Sign Up" page, Implement the "New Listing" form and button
+
