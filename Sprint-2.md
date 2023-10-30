@@ -28,6 +28,16 @@ BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
       3. Enter broker's name (last name, first name)
       4. Click on the 'Search' button. 
       5. View profiles that match the entered criteria.
+
+**User Story:Offers management (view, accept, reject)**
+  - User Type:
+  - Description:
+  - Acceptance Criteria:
+  - Acceptance Flow:
+
+
+
+
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 Duration of Task | Date (dd/mm/yy)  | Description of Task
