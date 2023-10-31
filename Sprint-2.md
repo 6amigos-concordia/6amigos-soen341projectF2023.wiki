@@ -21,6 +21,34 @@ BACK-END User Story 3 (Broker's Listings CRUD) | 16 | Khanh Huy Nguyen
 BACK-END User Story 2 (Appointment) | 14 | Kaothar Reda
 
 ## Backlogs
+
+User Story/Task Title | Story Points | Associated Tasks/Task Description | Priority | Risk | Explanation | Responsible
+-- | -- | -- | -- | -- | -- | --
+User Story 2: Booking Functionality (Continued) |   |   |   |   |   |  
+Implement Visit Request Form | 5 | Form for visit scheduling with date/time & username | High | Medium | New form creation needed | Front-End Team
+User Story 3: Broker's Listings Dashboard (Continued) |   |   |   |   |   |  
+'View More' & 'Edit' Listing Button | 4 | Toggle details view, edit form display | High | Medium | Integrate with backend for data | Front-End Team
+Implement Delete Listing Button | 4 | Delete button with confirmation & success message | High | Low | User needs to confirm deletion | Front-End Team
+User Story 4: Admin's Broker Dashboard |   |   |   |   |   |  
+Create Broker Dashboard | 8 | Display all brokers | Medium | High | New dashboard creation | Front-End Team
+'New Broker' Button & Form | 6 | Button opens new broker form | Medium | Medium | New form creation & validations | Front-End Team
+'View More' & 'Edit' Broker Button | 4 | Toggle details view, edit form display | Medium | Medium | Needs integration with backend for data | Front-End Team
+Implement Delete Broker Button | 4 | Delete button with confirmation & success message | Medium | Low | User needs to confirm deletion | Front-End Team
+User Story 5: Broker Dashboard |   |   |   |   |   |  
+His Postings | TBD | Display all listings by the broker | High | Medium | Brokers should be able to view their own listings | Front-End Team
+Requested Visits | TBD | Show visit requests with buttons to accept/deny | High | Medium | Brokers need to manage visit requests | Front-End Team
+His Information | TBD | Display broker's personal and professional details | Medium | Low | For broker's reference and update | Front-End Team
+User Story 6: User Dashboard |   |   |   |   |   |  
+Saved Listings | TBD | Display listings saved by the user | High | Low | Users should be able to view saved listings for future reference | Front-End Team
+Requested Visits Status | TBD | Display status of visit requests (accepted, denied, waiting) | High | Low | Users need to track their visit request status | Front-End Team
+History Page | TBD | Show a history of user actions/activities | Medium | Low | For users to view their past activities | Front-End Team
+User Story 7: Home Listing |   |   |   |   |   |  
+Broker Listing | TBD | Display listings by brokers | High | Medium | Users need to see available listings by brokers | Front-End Team
+User Story 8: Admin Dashboard |   |   |   |   |   |  
+Brokers List with CRUD | TBD | Display list of brokers with options to Create, Read, Update, and Delete | High | High | Admins should manage brokers | Front-End Team
+Button to Add Broker + Form | TBD | Provide a button that opens a form to add a new broker | High | Medium | New broker addition functionality for admin | Front-End Team
+
+
 ## User stories
 **User Story 5: Search for brokers**
   - User Type: Homebuyer
@@ -156,13 +184,16 @@ Find out how to send email reminders to users | 6 | Find out how to send emails 
 User Story 5:
 * Frontend:
   1. Implement a search bar that let users search for brokers.
+  2. Results page where the profiles of brokers are shown. Each result should have a clickable profile link.
+
 * Backend:
   1. Implement API endpoint that accepts broker's name (last name and first name). The API should return broker's profile.
 
 User Story 6:
 * Frontend:
-  1. Implement a 'submit offer' button
-  2. Implement `offer` form which user can fill in offer details. Include price, personal messages.
+  1. Design 'Submit Offer' Button
+  2. Develop Offer Form: Implement a form that pops up when the 'Submit Offer' button is clicked. The form should contain fields for: Offered price and Personal messages or notes
+  3. Form Validation and Confirmation Message
 
 * Backend:
   1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
@@ -171,6 +202,8 @@ User Story 6:
 User Story 7:
 * Frontend:
   1. Implement a 'favorite' button which has a 'heart' icon.
+  2. Create a dedicated page/layout for brokers where they can see all the offers submitted for their properties.
+  3. Accept/Reject Buttons
 
 * Backend:
   1. Property details should now contain offers that are linked to the property.
