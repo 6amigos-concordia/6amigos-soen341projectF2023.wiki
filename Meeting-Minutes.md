@@ -130,5 +130,5 @@ Zineb Alaoui:
 Assistance and Concerns:
 * Hawa-Afnane Said mentioned needing some assistance on the Filters.
 * Haifaa Janoudi requested feedback on the user interface of the Broker's dashboard.
-* Zineb Alaloui felt on track but highlighted the need for a quick team brainstorming session for the "New Listing" form's layout.
+* Zineb Alaoui felt on track but highlighted the need for a quick team brainstorming session for the "New Listing" form's layout.
 
