@@ -1,7 +1,7 @@
 ## Tasks
 ### User Story 5:
 * Backend:
-  1. Implement API endpoint that accepts broker's name (last name and first name). The API should return broker's profile.
+  1. Implement API endpoint that accepts broker's unique id. The API should return broker's profile.
 ### User Story 6:
 * Backend:
   1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
@@ -80,6 +80,6 @@ View Broker Information | 5 | Returns all broker profiles | High | Medium | Core
 Update Broker Details | 5 | Update broker details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 
 Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | Not-started | 
 User Story 5: Search for brokers |   |   |   |   |   |  
-Implement CREATE POST API | 6 | Accepts broker name (last and first) and return broker's profile | Medium | Medium | Need to coordinate with frontend team to know what they expect from broker's profile | Not-started | --
+Implement CREATE POST API | 6 | Accepts broker's unique id and return broker's profile | Medium | Medium | Need to coordinate with frontend team to know what they expect from broker's profile | Not-started | --
 
 ### Kaothar Reda
