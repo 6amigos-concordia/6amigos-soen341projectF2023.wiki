@@ -10,6 +10,14 @@
 * Backend:
   1. Property details should now contain offers that are linked to the property.
   2. Implement endpoint to handle broker decision on the property (accept/reject)
+
+User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed)| Assignee
+-- | -- | -- | --
+User Story 4: Managing Brokers |   |   |   |  
+Create a New Broker Profile | 5 |  | Khanh Huy Nguyen
+View Broker Information | 5 |  | Khanh Huy Nguyen
+Update Broker Details | 5 |  | Khanh Huy Nguyen
+Delete a Broker | 3 |  | Khanh Huy Nguyen
 ## Backlogs
 User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed)| Assignee
 -- | -- | -- | --
@@ -18,11 +26,6 @@ Implement appointments' cancel | 3 | Not-started | Kaothar Reda
 Find out how to send email reminders to users | 6 | Not-started | Kaothar Reda
 User Story 1: Search Functionality |   |   |   |  
 Implement search POST API | 5 | PR submitted | Jainam Shah
-User Story 4: Managing Brokers |   |   |   |  
-Create a New Broker Profile | 5 |  | Khanh Huy Nguyen
-View Broker Information | 5 |  | Khanh Huy Nguyen
-Update Broker Details | 5 |  | Khanh Huy Nguyen
-Delete a Broker | 3 |  | Khanh Huy Nguyen
 
 ## User stories
 **User Story 5: Search for brokers**
