@@ -17,7 +17,7 @@ User Story 2: Booking Functionality |   |   |   |
 Implement appointments' cancel | 3 | Not-started | Kaothar Reda
 Find out how to send email reminders to users | 6 | Not-started | Kaothar Reda
 User Story 1: Search Functionality |   |   |   |  
-Implement search POST API | 5 | PR submitted (Not working) | Jainam Shah
+Implement search POST API | 5 | PR submitted | Jainam Shah
 
 ## User stories
 **User Story 5: Search for brokers**
