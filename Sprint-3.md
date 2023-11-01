@@ -74,6 +74,11 @@ User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priori
 -- | -- | -- | -- | -- | -- | -- | --
 Wrote user story and tasks breakdown for sprint 3 | 30 minutes | -- | -- | -- | -- | Completed
 Project housekeeping | 60 minutes | Created milestones sprint 3. Linked uncompleted issues to milestone "Sprint 3", linked current issues to "Sprint 3".  | -- | -- | -- | Completed
+User Story 4: Managing brokers |   |   |   |   |   |  
+Create a New Broker Profile | 5 | Broker profile with the following details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | In-progress | 
+View Broker Information | 5 | Returns all broker profiles | High | Medium | Core features | Not-started | 
+Update Broker Details | 5 | Update broker details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 
+Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | Not-started | 
 User Story 5: Search for brokers |   |   |   |   |   |  
 Implement CREATE POST API | 6 | Accepts broker name (last and first) and return broker's profile | Medium | Medium | Need to coordinate with frontend team to know what they expect from broker's profile | Not-started | --
 
