@@ -10,10 +10,10 @@
 * Backend:
   1. Property details should now contain offers that are linked to the property.
   2. Implement endpoint to handle broker decision on the property (accept/reject)
-
+### User Story 4:
 User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed)| Assignee
 -- | -- | -- | --
-User Story 4: Managing Brokers |   |   |   |  
+Managing Brokers | | |
 Create a New Broker Profile | 5 |  | Khanh Huy Nguyen
 View Broker Information | 5 |  | Khanh Huy Nguyen
 Update Broker Details | 5 |  | Khanh Huy Nguyen
