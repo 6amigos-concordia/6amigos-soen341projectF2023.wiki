@@ -75,10 +75,10 @@ User Story 5:
 ### Khanh Huy Nguyen
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
-Wrote user story and tasks breakdown for sprint 3 | 30 minutes | -- | -- | -- | -- | Completed
-Project housekeeping | 60 minutes | Created milestones sprint 3. Linked uncompleted issues to milestone "Sprint 3", linked current issues to "Sprint 3".  | -- | -- | -- | Completed
-Unit testing for frontend and backend | 3h  | Implemented first frontend and backend unit tests as a template for future unit tests|   |   |   |  Completed
-Continuous Integration | 1h  | Created a CI pipeline that automatically builds and run project's tests for every PR and push |   |   |   |  
+Wrote user story and tasks breakdown for sprint 3 | 30 minutes | -- | -- | -- | -- | Completed | 30 minutes
+Project housekeeping | 60 minutes | Created milestones sprint 3. Linked uncompleted issues to milestone "Sprint 3", linked current issues to "Sprint 3".  | -- | -- | -- | Completed | 1h
+Unit testing for frontend and backend | 3h  | Implemented first frontend and backend unit tests as a template for future unit tests|   |   |   | Completed | 3h  
+Continuous Integration | 1h  | Created a CI pipeline that automatically builds and run project's tests for every PR and push |   |   |   |  Completed |1h  
 User Story 4: Managing brokers |   |   |   |   |   |  
 Create a New Broker Profile | 5 | Broker profile with the following details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 
 View Broker Information | 5 | Returns all broker profiles | High | Medium | Core features | In-progress | 
