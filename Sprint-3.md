@@ -69,6 +69,9 @@ Implement search POST API | 5 | PR submitted | Jainam Shah
 
 ## Backend Developers
 ### Jainam Shah
+User Story 5:
+* Backend:
+  1. Implement API endpoint that accepts broker's unique id. The API should return broker's profile.
 ### Khanh Huy Nguyen
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
@@ -83,3 +86,6 @@ User Story 5: Search for brokers |   |   |   |   |   |  
 Implement CREATE POST API | 6 | Accepts broker's unique id and return broker's profile | Medium | Medium | Need to coordinate with frontend team to know what they expect from broker's profile | Not-started | --
 
 ### Kaothar Reda
+* Backend:
+  1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
+  2. Notify the broker who is responsible for the property about the offer.
