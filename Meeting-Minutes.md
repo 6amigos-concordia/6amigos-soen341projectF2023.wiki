@@ -132,47 +132,21 @@ Assistance and Concerns:
 * Haifaa Janoudi requested feedback on the user interface of the Broker's dashboard.
 * Zineb Alaoui felt on track but highlighted the need for a quick team brainstorming session for the "New Listing" form's layout.
 
-### 30th Oct - Front-End Team Meeting: Sprint 2 Submission Review
+### 4th Nov- Back-End Team Meeting: Demonstration of the Template for unit testing
 
 Duration: 60 minutes
 
 Agenda:
-- Review of Sprint 2 Completion
-- Discussing Feedback and Planning for the Next Sprint
+- Unit test for backend
+- Discussion on task on progress for Spring 3 
 
 Attendees:
-- Zineb Alaoui
-- Hawa-Afnane Said
-- Haifaa Janoudi
+- Kaothar Reda
+- Khanh Huy Nguyen
+- Jainam Shah
 
 Summary:
-- On 30th October, the Frontend Team convened to discuss the successful completion of Sprint 2 tasks, gather feedback, and strategize for the upcoming sprint.
+- The Backend Team met to discuss the progress and setbacks so far for the spring 3, gather feedback, and task breakdown (added to the wifi page).
+- Khanh Huy Nguyen demonstrated to the rest of the team the functionality of the unit test, fixed a bug in the unit test, and showed the behavior. 
 
-Action Items for Next Sprint:
-
-- Broker Dashboard:
-1. > Display the broker's own postings.
-1. > Showcase requested visits with the functionality to accept or deny them.
-1. > Present comprehensive broker information.
-
-- User Dashboard:
-1. Feature saved listings.
-1. Display requested visits along with their current status (accepted, denied, or waiting).
-1. Develop a history page to track previous activities.
-
-- Admin Dashboard:
-1. List all brokers with CRUD (Create, Read, Update, Delete) functionality.
-1. Implement a button leading to a form for adding new brokers.
-
-- Home Listing:
-1. Design and implement a search bar that lets users search for brokers.
-1. Develop a results page where broker profiles are showcased. Each result should have a clickable link directing to the broker's full profile.
-
-- Broker Listing:
-1. Design the 'Submit Offer' button.
-1. Develop an offer form that pops up when the 'Submit Offer' button is clicked. The form should contain fields for the offered price and any personal messages or notes.
-1. Implement form validation and display a confirmation message upon successful submission.
-1. Introduce a 'favorite' feature, represented by a 'heart' icon, allowing users to save and quickly access their preferred listings.
-1. Create a dedicated page/layout for brokers where they can see all the offers submitted for their properties.
-1. Integrate accept/reject buttons allowing brokers to handle decisions on offers.
 
