@@ -23,7 +23,7 @@ User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed
 -- | -- | -- | --
 User Story 2: Booking Functionality |   |   |   | 
 Implement appointments' cancel | 3 | Completed | Kaothar Reda
-Find out how to send email reminders to users | 6 | Not-started | Kaothar Reda
+Find out how to send email reminders to users | 6 | Started | Kaothar Reda
 User Story 1: Search Functionality |   |   |   |  
 Implement search POST API | 5 | PR submitted | Jainam Shah
 
@@ -88,15 +88,13 @@ Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | No
 ### Kaothar Reda
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
-Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile. | | -- | -- | -- | -- | Started | 
+Implement appointments' cancel | 3 |  | High | |  | Completed | 3 hours 
+Find out how to send email reminders to users | 6 |  | High | |  | Started| 
+Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile. | 5 | -- | -- | -- | -- | Not-Started | 
 Notify the broker who is responsible for the property about the offer.| |  | -- | -- | -- | | 
-Unit testing for frontend and backend | 3h  | Implemented first frontend and backend unit tests as a template for future unit tests|   |   |   | Completed | 3h  
-Continuous Integration | 1h  | Created a CI pipeline that automatically builds and run project's tests for every PR and push |   |   |   |  Completed |1h  
-User Story 4: Managing brokers |   |   |   |   |   |  
-Create a New Broker Profile | 5 | Broker profile with the following details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 
-View Broker Information | 5 | Returns all broker profiles | High | Medium | Core features | In-progress | 
-Update Broker Details | 5 | Update broker details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 
-Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | Not-started |
+Unit testing for AppointmentRepository | 2  | Implemented unit test for the Appointment Repository|   |   |   | Completed | 30min  
+Meeting Minutes |  | |   |   |   |  Started | 15min  
+
 
 ### Kaothar Reda
 * Backend:
