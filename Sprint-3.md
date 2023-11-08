@@ -65,6 +65,13 @@ Implement search POST API | 5 | PR submitted | Jainam Shah
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
+
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  120 minutes    | 08/11/2023       | Design the property offer page on Figma
+  300 minutes    | 08/11/2023       | Code from scratch the property offer page 
+
+
 ### Haifaa Janoudi
 
 ## Backend Developers
