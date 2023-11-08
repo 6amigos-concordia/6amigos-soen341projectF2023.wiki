@@ -95,8 +95,3 @@ Notify the broker who is responsible for the property about the offer.| |  | -- 
 Unit testing for AppointmentRepository | 2  | Implemented unit test for the Appointment Repository|   |   |   | Completed | 30min  
 Meeting Minutes |  | |   |   |   |  Started | 15min  
 
-
-### Kaothar Reda
-* Backend:
-  1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
-  2. Notify the broker who is responsible for the property about the offer.
