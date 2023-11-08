@@ -159,8 +159,8 @@ Property listings: `address | details: Description, #bedrooms, #bathrooms| Appoi
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed)| Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
 User Story 1: Search Functionality |   |   |   |   |   |  
-Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Not-started
-Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Not-started
+Implement search POST API | 5 | API Should accept: number of bedrooms, bathrooms, price range, districts. This endpoint should return a list of all the houses that matches the search params. | High | Medium | Needed to provide frontend with data from searches | Completed | 2 hours
+Implement search GET API | 5 | Returns all house listings. | High | Medium| Needed to provide frontend with data from searches, might be difficult since we are handling string querries | Completed | 2 hours
 ### Khanh Huy Nguyen
 
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
