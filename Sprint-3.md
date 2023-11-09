@@ -73,6 +73,10 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 
 
 ### Haifaa Janoudi
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  300 minutes    | 07/11/2023       | code from scratch the broker dashboard 
+  240 minutes    | 08/11/2023       | make the page responsive and make appear a notification updating the status
 
 ## Backend Developers
 ### Jainam Shah
