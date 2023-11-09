@@ -149,4 +149,51 @@ Summary:
 - The Backend Team met to discuss the progress and setbacks so far for the spring 3, gather feedback, and task breakdown (added to the wifi page).
 - Khanh Huy Nguyen demonstrated to the rest of the team the functionality of the unit test, fixed a bug in the unit test, and showed the behavior. 
 
+### 9th Nov- Back-End and Front-End Team Meeting
+
+Time: 120 minutes
+
+Attendees:
+* Jainam Shah
+* Hawa-Afnane Said
+* Haifaa Janoudi
+* Zineb Alaoui Aziz
+* Kaothar Reda
+* Khanh Huy Nguyen
+
+Agenda:
+* Catch-Up on Everyone's Progress
+* Discussing about Linking Frontend and Backend
+* Learning to Run the Backend
+* Introduction to Axios
+* Coordination between Team Members
+* Ensuring Consistency across Backend and Frontend
+
+Minutes:
+* 		Progress Update:
+    * Each team member updated on their current progress.
+    * Emphasis on starting the integration of frontend and backend components.
+* 		Backend Setup:
+    * Reviewed the process of running the backend.
+    * Necessary steps include being in the server folder, then the real_estate folder, and running the RealEstateApplication.
+    * Main class identified: com.realestate.real_estate.RealEstateApplication.
+* 		Docker Desktop and Java Application:
+    * The front-team needs to download Docker Desktop (refer to the readme file for instructions).
+    * After installation, execute docker compose build and docker compose up.
+    * Post Docker setup, run the application.
+* 		Introduction to Axios by Huy:
+    * Huy introduced the team to Axios for managing HTTP requests.
+* 		Team Coordination:
+    * Kaothar and Haifa are to coordinate on the appointment feature.
+    * Hawa and Jainam will work together on the search bar for properties.
+    * Zineb and Huy need to collaborate on researching brokers.
+    * All team members are urged to maintain alignment in variables and information shared between the backend and frontend.
+* 		Code Snippets and Variables:
+    * Discussed the usage of await Api.Properties.getAllProperties.
+    * Backend connection via REACT_APP_API set to LOCALHOST/8080.
+
+Actions:
+* Each team to coordinate on their respective tasks.
+* All members to ensure they have Docker Desktop installed and set up.
+* Regular updates to be shared in the team channel for synchronization of front and backend development.
 
