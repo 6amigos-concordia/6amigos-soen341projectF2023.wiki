@@ -96,7 +96,7 @@ Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | No
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
 Implement appointments' cancel | 3 |  | High | |  | Completed | 3 hours 
-Find out how to send email reminders to users | 6 |  | High | |  | Started| 
+Find out how to send email reminders to users | 6 |  | High | |  | Completed| 5 hours
 Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile. | 5 | -- | -- | -- | -- | Not-Started | 
 Notify the broker who is responsible for the property about the offer.| |  | -- | -- | -- | | 
 Unit testing for AppointmentRepository | 2  | Implemented unit test for the Appointment Repository|   |   |   | Completed | 30min  
