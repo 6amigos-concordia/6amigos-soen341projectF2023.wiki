@@ -97,6 +97,7 @@ User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priori
 -- | -- | -- | -- | -- | -- | -- | --
 Implement appointments' cancel | 3 |  | High | |  | Completed | 3 hours 
 Find out how to send email reminders to users | 6 | send out email confirmation to the user when they book an appointment including their name, the address and date of the appointment | High | |  | Completed| 5 hours
+User Story 6: Submitting an offer to buy a property |   |   |   |   |   |  
 Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile. | 5 | -- | -- | -- | -- | Started | 
 Notify the broker who is responsible for the property about the offer.| |  | -- | -- | -- | | 
 Unit testing for AppointmentRepository | 2  | Implemented unit test for the Appointment Repository|   |   |   | Completed | 30min  
