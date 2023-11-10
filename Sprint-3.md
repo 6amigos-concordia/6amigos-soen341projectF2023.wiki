@@ -23,7 +23,7 @@ User Story/Task Title | Points/Time| Status (Not-started, In-progress, Completed
 -- | -- | -- | --
 User Story 2: Booking Functionality |   |   |   | 
 Implement appointments' cancel | 3 | Completed | Kaothar Reda
-Find out how to send email reminders to users | 6 | Started | Kaothar Reda
+Find out how to send email reminders to users | 6 | Completed | Kaothar Reda
 User Story 1: Search Functionality |   |   |   |  
 Implement search POST API | 5 | PR submitted | Jainam Shah
 
