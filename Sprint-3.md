@@ -80,6 +80,17 @@ Implement search POST API | 5 | PR submitted | Jainam Shah
      5. The broker can choose to accept or reject the offer, initiating the transaction process accordingly.
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
+
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  200 minutes    | 01/11/2023       | The page displays property brokers in a grid layout, featuring a navigation bar and a search bar at the top. Each broker listing includes a photo, name, number of listings, and a brief bio.
+  300 minutes    | 02/11/2023       | I coded a React component to represent a broker's profile.This component display a broker's profile, including personal details, contact information, general information, and properties associated with the broker. 
+ 130 minutes     | 7/11/2023       | I created a full-page 'Submit Offer' form with state management, form-handling, and conditional rendering, similar to 'Request a Visit'. I then set up unit tests with Jest and React Testing Library, resolving issues related to Jest configuration and setting the test environment to jsdom.
+240 minutes     | 10/11/2023       | Fixing Parcel,Pull Request Failing and Linking backend to Frontend for Listing prop
+ 40 minutes     | 10/11/2023       | Update Wiki and Meeting minutes
+
+
+
 ### Hawa-Afnane Said
 
 Duration of Task | Date (dd/mm/yy)  | Description of Task
