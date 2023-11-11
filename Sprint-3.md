@@ -1,12 +1,28 @@
 ## Tasks
 ### User Story 5:
+
+* Frontend:
+  1. Search Bar Implementation: Develop a user-friendly search bar on the main page or a dedicated search page.
+  2. Broker Profile Results Page: Design a results page to display the profiles of brokers matching the search criteria. 
+  3. Each broker's profile should be presented with essential information and a clickable link for detailed view.
+  4. Ensure the search functionality and results display are responsive across various devices.
 * Backend:
   1. Implement API endpoint that accepts broker's unique id. The API should return broker's profile.
+
 ### User Story 6:
+* Frontend:
+  1. Submit Offer' Button Design
+  2. Broker Submission Form: Develop an interactive form that opens upon clicking the 'Submit Offer' button. Form fields should include: Offered price, personal messages or notes. Implement real-time validation for the form inputs.
+
 * Backend:
   1. Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile.
   2. Notify the broker who is responsible for the property about the offer.
 ### User Story 7:
+
+* Frontend:
+  1. Favorite' Button Implementation: Add a 'favorite' button with a heart icon on each property listing.
+  2. Broker Offer Management Interface: Create a specialized interface for brokers to view and manage offers received. Implement Accept/Reject options for each offer and ensure these actions are easily performed.
+
 * Backend:
   1. Property details should now contain offers that are linked to the property.
   2. Implement endpoint to handle broker decision on the property (accept/reject)
