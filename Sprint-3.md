@@ -105,5 +105,5 @@ User Story 6: Submitting an offer to buy a property |   |   |   |   |   | �
 Implement API endpoint that accepts `offer` and save it in the database. Offer should be linked to a property and a broker profile. Buyer is notified when the offer is submit through email| 5 | -- | -- | -- | -- | Completed | 4 hours
 Notify the broker who is responsible for the property about the offer.| |  | -- | -- | -- | | 
 Unit testing for AppointmentRepository | 2  | Implemented unit test for the Appointment Repository|   |   |   | Completed | 30min  
-Meeting Minutes backend |  | |   |   |   |  Started | 15min  
+Meeting Minutes backend |  | |   |   |   |  Completed | 15min  
 
