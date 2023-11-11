@@ -70,6 +70,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
   120 minutes    | 08/11/2023       | Design the property offer page on Figma
   300 minutes    | 08/11/2023       | Code from scratch the property offer page 
+  30 minutes     | 10/11/2023       | Linking Dashboard through link on navbar 
 
 
 ### Haifaa Janoudi
