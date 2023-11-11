@@ -1,7 +1,7 @@
 ## Tasks
 ## Backlogs
 ## User stories
-**User Story 5: Mortgage Calculator**
+**User Story 8: Mortgage Calculator**
   - User Type: Homebuyer
   - Description: Home buyers should be able to calculate their mortgage
   - Acceptance Criteria: 
