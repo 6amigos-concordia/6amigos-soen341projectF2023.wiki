@@ -119,9 +119,9 @@ Project housekeeping | 60 minutes | Created milestones sprint 3. Linked uncomple
 Unit testing for frontend and backend | 3h  | Implemented first frontend and backend unit tests as a template for future unit tests|   |   |   | Completed | 3h  
 Continuous Integration | 1h  | Created a CI pipeline that automatically builds and run project's tests for every PR and push |   |   |   |  Completed |1h  
 User Story 4: Managing brokers |   |   |   |   |   |  
-Create a New Broker Profile | 5 | Broker profile with the following details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Completed | 
+Create a New Broker Profile | 5 | Broker profile with the following details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Completed | 3h
 View Broker Information | 5 | Returns all broker profiles | High | Medium | Core features | Completed | 3h
-Update Broker Details | 5 | Update broker details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Not-started | 2h
+Update Broker Details | 5 | Update broker details (including name, date of birth, education information, and real estate experience) | High | Medium | Core features | Completed | 2h
 Delete a Broker | 3 | Delete broker profile | High | Medium | Core features | Completed | 2h
 
 ### Kaothar Reda
