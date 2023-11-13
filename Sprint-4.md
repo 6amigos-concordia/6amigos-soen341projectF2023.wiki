@@ -1,4 +1,11 @@
 ## Tasks
+User Story/Task Title |Story Points| Assignee
+-- | -- | --
+User dashboard        |  | Hawa-Afnane Said
+Footer of the website |  | Haifaa Janoudi
+Admin Dashboard       |  | Haifaa Janoudi
+
+
 ## Backlogs
 ## User stories
 **User Story 8: Mortgage Calculator**
