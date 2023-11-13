@@ -7,10 +7,11 @@
   - Acceptance Criteria: 
   - Acceptance Flow: 
       1. Navigate to the website's homepage. 
-      2. Locate the mortgage calculator on the homepage. 
-      3. Enter parameters: Interest rates, house price.
-      4. Click on the 'Confirm' button. 
-      5. Results should be automatically displayed.
+      2. Locate the mortgage calculator link on the homepage. 
+      3. Press the link to be redirected to the calculator
+      4. Enter parameters: Property Price, Down Payment, Interest Rate, Loan Period
+      5. Click on the 'Confirm' button. 
+      6. Results should be automatically displayed.
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
