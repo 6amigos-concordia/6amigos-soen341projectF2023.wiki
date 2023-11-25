@@ -28,3 +28,6 @@ Admin Dashboard       |  | Haifaa Janoudi
 ### Jainam Shah
 ### Khanh Huy Nguyen
 ### Kaothar Reda
+User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
+-- | -- | -- | -- | -- | -- | -- | --
+Implement Sign in | 5 |  | High | Low| Implement sign-in that checks if username and password exist and match, for either buyer or Listing broker | Started| 
