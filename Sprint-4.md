@@ -5,6 +5,71 @@ User dashboard        |  | Hawa-Afnane Said
 Footer of the website |  | Haifaa Janoudi
 Admin Dashboard       |  | Haifaa Janoudi
 
+# Acceptance Tests
+# Acceptance Test for User Story 5: Search for Brokers
+
+## User Story Link
+- User Story 5 - Search for Brokers
+
+## Task
+- Implement a search function on the homepage to find brokers by name.
+
+### AT-1: Successful Broker Search
+1. **Given** that I am a homebuyer on the website's homepage,
+2. **When** I locate the search tool and enter the full name (last name, first name) of a broker,
+3. **And** click on the 'Search' button,
+4. **Then** I should see profiles that match the entered criteria.
+
+### AT-2: No Results Found Handling
+1. **Given** that I am a homebuyer on the website's homepage,
+2. **When** I enter a name in the search tool that does not match any brokers,
+3. **And** click on the 'Search' button,
+4. **Then** I should see a message indicating that no matching profiles were found.
+
+---
+
+# Acceptance Test for User Story 6: Submitting an Offer to Buy a Property
+
+## User Story Link
+- User Story 6 - Submitting an Offer to Buy a Property
+
+## Task
+- Create a feature for submitting offers on property listings.
+
+### AT-3: Offer Submission Workflow
+1. **Given** that I am a homebuyer viewing a property's details page,
+2. **When** I locate and click on the "Submit Offer" button
+3. **And** fill out the required offer details,
+4. **And** submit the offer,
+5. **Then** the broker managing the property should receive my offer.
+
+### AT-4: Validation of Offer Details
+1. **Given** that I am on the offer submission form,
+2. **When** I submit the form with incomplete or invalid information,
+3. **Then** I should be prompted to correct the errors before the offer can be successfully submitted.
+
+---
+
+# Acceptance Test for User Story 7: Offers Management (View, Accept, Reject)
+
+## User Story Link
+- User Story 7 - Offers Management
+
+## Task
+- Implement a system for brokers to manage offers from homebuyers.
+
+### AT-5: Notification and Management of offers
+1. **Given** a homebuyer favorites a property by clicking the heart icon,
+2. **When** this action occurs,
+3. **Then** the property should be saved,
+4. **And** the user should be able to access the property details, make an offer or book an appointment.
+
+### AT-6: Decision Feedback
+1. **Given** that I am a broker reviewing an offer,
+2. **When** I choose to accept or reject the offer,
+3. **Then** the system should update the offer status accordingly,
+4. **And** send a notification to the homebuyer about the decision.
+
 
 ## Backlogs
 ## User stories
