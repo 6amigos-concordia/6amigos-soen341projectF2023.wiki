@@ -197,3 +197,47 @@ Actions:
 * All members to ensure they have Docker Desktop installed and set up.
 * Regular updates to be shared in the team channel for synchronization of front and backend development.
 
+### Meeting Minutes - November 16th, Back-End and Front-End Team Check-In
+
+Time: 30 minutes
+
+Attendees:
+
+* Jainam Shah
+* Hawa-Afnane Said
+* Haifaa Janoudi
+* Zineb Alaoui Aziz
+* Kaothar Reda
+* Khanh Huy Nguyen
+
+Agenda:
+* Progress Updates
+* Backend-Frontend Integration
+* Status of Search Bar and Appointment Feature
+* Front-End Data Display and Addition
+* Discussion on User Stories
+
+Minutes:
+
+Progress Updates:
+* Each team member provided an update on their work since the last meeting.
+* Backend-Frontend Integration:
+Discussed the progress made in linking the backend and frontend components.
+Identified areas where further collaboration is needed.
+* Status of Search Bar and Appointment Feature:
+Confirmed that work on the search bar for properties and the appointment feature is ongoing.
+Team members shared their current status and any difficulties faced.
+* Front-End Data Display and Addition:
+Discussed how the front-end team is handling data display and addition.
+Any issues or questions regarding data handling were addressed.
+Discussion on User Stories:
+Reviewed the user stories for the project.
+Clarified any ambiguities and ensured everyone's understanding.
+Agreed upon the priority of user stories and deadlines for completion.
+* Actions:
+Continue working on the backend-frontend integration and coordinate closely to resolve any integration issues.
+Team members responsible for the search bar and appointment feature to provide regular updates on progress.
+Front-end team to focus on understanding how to retrieve and display data and add new data elements.
+Review and refine user stories, ensuring they align with the project's goals and timeline.
+Set up a follow-up meeting to track progress and discuss any further issues or developments.
+
