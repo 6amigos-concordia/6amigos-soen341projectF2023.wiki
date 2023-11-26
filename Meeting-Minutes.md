@@ -241,3 +241,51 @@ Front-end team to focus on understanding how to retrieve and display data and ad
 Review and refine user stories, ensuring they align with the project's goals and timeline.
 Set up a follow-up meeting to track progress and discuss any further issues or developments.
 
+### Meeting Minutes - November 25th
+
+Time: 120 minutes
+
+Attendees:
+* Jainam Shah
+* Hawa-Afnane Said
+* Haifaa Janoudi
+* Zineb Alaoui Aziz
+* Khanh Huy Nguyen
+
+Agenda:
+1. Task Assignments
+2. Updates on Meeting Minutes and GitHub Repository
+3. Software Bug Repair
+4. Code Review and Backend Link Fix
+5. Front-End to Backend Data Transfer
+6. Sprint Submission Preparation
+
+Minutes:
+
+1. **Task Assignments:**
+   * Tasks were assigned to team members for the upcoming work.
+   * Each member agreed to take on specific responsibilities.
+
+2. **Updates on Meeting Minutes and GitHub Repository:**
+   * Zineb confirmed that the meeting minutes would be updated accordingly.
+   * The file structure organization in the GitHub repository was noted as completed.
+
+3. **Software Bug Repair (Jainam):**
+   * Jainam was tasked with searching for and repairing software bugs in the codebase.
+   * The use of automatic debugging tools was encouraged for efficient bug detection and resolution.
+
+4. **Code Review and Backend Link Fix (Everyone):**
+   * All team members were assigned the responsibility of performing a code review.
+
+
+5. **Front-End to Backend Data Transfer:**
+   * The front-end team informed the back-end team about the needed variables and endpoints.
+   * Ensured that the necessary data transfer for front-end functionality was in place.
+
+6. **Sprint Submission Preparation:**
+   * A discussion centered around ensuring that all work is on track for the sprint submission.
+   * Emphasized the importance of cross-team coordination to resolve any pending issues.
+
+Actions:
+* Front-end and back-end teams to maintain open communication for smooth data transfer.
+* Continue coordination to meet the sprint submission deadline successfully.
