@@ -77,6 +77,10 @@ Admin Dashboard       |  | Haifaa Janoudi
   - User Type: Homebuyer
   - Description: Home buyers should be able to calculate their mortgage
   - Acceptance Criteria: 
+1. The calculator should be easily accessible from the website's homepage.
+2. Users must be able to enter key parameters: Property Price, Down Payment, Interest Rate, and Loan Period.
+3. Upon clicking the 'Calculate' button, the calculator should compute the monthly mortgage payment.
+4. The results should be displayed clearly and be easy to understand.
   - Acceptance Flow: 
       1. Navigate to the website's homepage. 
       2. Locate the mortgage calculator link on the homepage. 
@@ -85,26 +89,22 @@ Admin Dashboard       |  | Haifaa Janoudi
       5. Click on the 'Calculate' button. 
       6. Results should be automatically displayed.
 
-# User Story 9: Offer Management (Broker Profile)
-
-## User Type
-- Broker
-
-## Description
-- As a Broker, I need a system to efficiently manage, view, and respond to offers on properties I am representing. This will enable me to handle transactions more effectively and maintain clear communication with potential buyers.
-
-## Acceptance Criteria
+**User Story 9: Offer Management (Broker Profile)**
+  - User Type: Broker
+  - Description: As a Broker, I need a system to efficiently manage, view, and respond to offers on properties I am representing. This will enable me to handle transactions more effectively and maintain clear communication with potential buyers.
+- Acceptance Criteria: 
 1. Brokers should have access to an 'Offer Management' system within their profile.
 2. The system should allow brokers to view all current and past offers made on properties they manage.
 3. Brokers should be able to respond to offers (accept, or reject) directly through the system.
 4. Brokers should receive real-time notifications in their profile for any new offers on their properties.
-
-## Acceptance Flow
+  - Acceptance Flow: 
 1. Navigate to and log into the broker profile.
 2. Access the 'Offer Management' section within the profile dashboard.
 3. View and manage incoming and past offers.
 4. Respond to offers and communicate decisions to homebuyers.
 
+
+## Acceptance Flow
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
