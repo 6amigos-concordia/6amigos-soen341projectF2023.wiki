@@ -108,6 +108,11 @@ Admin Dashboard       |  | Haifaa Janoudi
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  120 minutes    | 24/11/2023       | Switch up the design of the search bar to match the backend
+  180 minutes    | 25/11/2023       | Coding the code to link the frontend and backend of the searchbar(Still not done cause backend not done)
+
 ### Haifaa Janoudi
 
 ## Backend Developers
