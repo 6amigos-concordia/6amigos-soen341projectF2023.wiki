@@ -84,6 +84,27 @@ Admin Dashboard       |  | Haifaa Janoudi
       4. Enter parameters: Property Price, Down Payment, Interest Rate, Loan Period
       5. Click on the 'Calculate' button. 
       6. Results should be automatically displayed.
+
+# User Story 9: Offer Management (Broker Profile)
+
+## User Type
+- Broker
+
+## Description
+- As a Broker, I need a system to efficiently manage, view, and respond to offers on properties I am representing. This will enable me to handle transactions more effectively and maintain clear communication with potential buyers.
+
+## Acceptance Criteria
+1. Brokers should have access to an 'Offer Management' system within their profile.
+2. The system should allow brokers to view all current and past offers made on properties they manage.
+3. Brokers should be able to respond to offers (accept, or reject) directly through the system.
+4. Brokers should receive real-time notifications in their profile for any new offers on their properties.
+
+## Acceptance Flow
+1. Navigate to and log into the broker profile.
+2. Access the 'Offer Management' section within the profile dashboard.
+3. View and manage incoming and past offers.
+4. Respond to offers and communicate decisions to homebuyers.
+
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
 ### Hawa-Afnane Said
