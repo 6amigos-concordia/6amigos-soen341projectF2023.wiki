@@ -123,7 +123,10 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
   180 minutes    | 25/11/2023       | Coding the code to link the frontend and backend of the searchbar(Still not done cause backend not done)
 
 ### Haifaa Janoudi
-
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  240 minutes    | 25/11/2023       | merging fronted with backend for sending an email for appointments booked
+  
 ## Backend Developers
 ### Jainam Shah
 ### Khanh Huy Nguyen
