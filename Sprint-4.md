@@ -3,7 +3,7 @@ User Story/Task Title |Story Points| Assignee
 -- | -- | --
 Link backend and frontend for the search bar for the properties        |  | Hawa-Afnane Said
 Link backend and frontend for the book appointment feature |  | Haifaa Janoudi
-Link backend and frontend for the offer feature    |  | Zineb Alaoui Aziz
+Link backend and frontend for the offer feature & broker search bar    |  | Zineb Alaoui Aziz
 
 # Acceptance Tests
 # Acceptance Test for User Story 5: Search for Brokers
@@ -59,7 +59,7 @@ Link backend and frontend for the offer feature    |  | Zineb Alaoui Aziz
 - Implement a system for brokers to manage offers from homebuyers.
 
 ### AT-5: Notification and Management of offers
-1. **Given** a homebuyer favorites a property by clicking the heart icon,
+1. **Given** a homebuyer favourites a property by clicking the heart icon,
 2. **When** this action occurs,
 3. **Then** the property should be saved,
 4. **And** the user should be able to access the property details, make an offer or book an appointment.
@@ -96,7 +96,7 @@ Link backend and frontend for the offer feature    |  | Zineb Alaoui Aziz
 1. Brokers should have access to an 'Offer Management' system within their profile.
 2. The system should allow brokers to view all current and past offers made on properties they manage.
 3. Brokers should be able to respond to offers (accept, or reject) directly through the system.
-4. Brokers should receive real-time notifications in their profile for any new offers on their properties.
+4. Brokers should receive real-time notifications in their profiles for any new offers on their properties.
   - Acceptance Flow: 
 1. Navigate to and log into the broker profile.
 2. Access the 'Offer Management' section within the profile dashboard.
@@ -120,12 +120,12 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
   120 minutes    | 24/11/2023       | Switch up the design of the search bar to match the backend
-  180 minutes    | 25/11/2023       | Coding the code to link the frontend and backend of the searchbar(Still not done cause backend not done)
+  240 minutes    | 25/11/2023       | Coding the code to link the frontend and backend of the search bar (Still not done cause the backend is not done)
 
 ### Haifaa Janoudi
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
-  240 minutes    | 25/11/2023       | merging fronted with backend for sending an email for appointments booked
+  240 minutes    | 25/11/2023       | Merging fronted with backend for sending an email for appointments booked
   
 ## Backend Developers
 ### Jainam Shah
