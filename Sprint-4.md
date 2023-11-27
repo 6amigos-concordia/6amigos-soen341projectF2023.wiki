@@ -1,9 +1,9 @@
 ## Tasks
 User Story/Task Title |Story Points| Assignee
 -- | -- | --
-User dashboard        |  | Hawa-Afnane Said
-Footer of the website |  | Haifaa Janoudi
-Admin Dashboard       |  | Haifaa Janoudi
+Link backend and frontend for the search bar for the properties        |  | Hawa-Afnane Said
+Link backend and frontend for the book appointment feature |  | Haifaa Janoudi
+Link backend and frontend for the offer feature    |  | Zineb Alaoui Aziz
 
 # Acceptance Tests
 # Acceptance Test for User Story 5: Search for Brokers
