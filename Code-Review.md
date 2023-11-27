@@ -30,3 +30,8 @@ The api call should be in `api.js` file. This will allow us to reuse the api cal
 
 There are error handling within this component which ensures graceful handling in case of error.
 
+### Testing
+
+There is a unit test for this component and it is getting run for every Pull Request. This ensures the application is still working after changes.
+
+![image](https://github.com/6amigos-concordia/6amigos-soen341projectF2023/assets/91811941/345a1fd4-e0cb-4b7b-a486-09e55e93a856)
