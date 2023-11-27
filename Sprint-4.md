@@ -140,5 +140,5 @@ Code Review for `addBroker` folder | 30 minutes | -- | -- | -- | -- | Completed 
 ### Kaothar Reda
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
-Implement Sign in | 5 |  | High | Low| Implement sign-in that autenticath, for buyer or Listing broker renter or admin | | 
-Implement Sign up | 5 |  | High | Low| Implement sign-up depending on the user type, that register their information | | 
+Implement Sign in | 5 |  | High | Low| Implement sign-in that autenticath, for buyer or Listing broker renter or admin | 3h | 
+Implement Sign up | 5 |  | High | Low| Implement sign-up depending on the user type, that register their information | 3h | 
