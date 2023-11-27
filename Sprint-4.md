@@ -129,7 +129,7 @@ Duration of Task | Date (dd/mm/yy)  | Description of Task
 ### Khanh Huy Nguyen
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
-Wrote user story and tasks breakdown for sprint 3 | 30 minutes | -- | -- | -- | -- | Completed | 30 minutes
+Wrote user story and tasks breakdown for sprint 4 | 30 minutes | -- | -- | -- | -- | Completed | 30 minutes
 Search Broker with ID | 5 | Get Broker profile using id | High | Medium | Core features | Completed | 3h
 Search Property with ID | 5 | Get Property listing using id | High | Medium | Core features | Completed | 3h
 Integrate Appointment submission with backend | 5 | Connect frontend component with backend endpoint | High | Medium | Core features | Completed | 4h
