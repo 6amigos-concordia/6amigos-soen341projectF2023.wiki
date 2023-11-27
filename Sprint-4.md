@@ -104,9 +104,18 @@ Admin Dashboard       |  | Haifaa Janoudi
 4. Respond to offers and communicate decisions to homebuyers.
 
 
-## Acceptance Flow
 ## Frontend Developers
 ### Zineb Alaoui Aziz (UI Lead)
+
+Duration of Task | Date (dd/mm/yy)  | Description of Task
+-------------    | -------------    | -------------
+  120 minutes    | 15/11/2023       | BrokersList and Broker Profile Linked to back end
+  30 minutes     | 15/11/2023       | BrokersList and Broker Profile Linked to back end
+  30 minutes     | 16/11/2023       | Connected PropertyListing to backend getAllProperties
+  30 minutes     | 25/11/2023       | Add broker buttons
+  100 minutes    | 26/11/2023       | Updated Wiki and Meeting minutes
+
+
 ### Hawa-Afnane Said
 Duration of Task | Date (dd/mm/yy)  | Description of Task
 -------------    | -------------    | -------------
