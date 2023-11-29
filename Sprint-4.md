@@ -137,6 +137,7 @@ Search Broker with ID | 5 | Get Broker profile using id | High | Medium | Core f
 Search Property with ID | 5 | Get Property listing using id | High | Medium | Core features | Completed | 3h
 Integrate Appointment submission with backend | 5 | Connect frontend component with backend endpoint | High | Medium | Core features | Completed | 4h
 Code Review for `addBroker` folder | 30 minutes | -- | -- | -- | -- | Completed | 30 minutes
+Search Property with address | 5 | Get Property listing using user inputs | High | Medium | Core features | Completed | 2.5h
 ### Kaothar Reda
 User Story/Task Title | Points/Time | Associated Tasks/Task Description | Priority | Risk | Explanation | Status (Not-started, In-progress, Completed) | Time spent so far
 -- | -- | -- | -- | -- | -- | -- | --
