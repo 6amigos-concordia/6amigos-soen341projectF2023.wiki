@@ -289,3 +289,23 @@ Minutes:
 Actions:
 * Front-end and back-end teams to maintain open communication for smooth data transfer.
 * Continue coordination to meet the sprint submission deadline successfully.
+
+### Meeting Minutes - November 29th
+Time: 120 minutes
+
+Attendees:
+* Zineb Alaoui Aziz
+* Kaothar Reda
+
+Agenda:
+1. Linking Sign-up and Sing-in backend to frontend
+2. Linking Submit offer backend to frontend
+
+Action:
+
+- Changed the Offer class and the offer form to function properly 
+
+- added handlesubmition to frontend to send in the proper format the information to API, POST for sign-in sign-up and add/offer
+
+- meeting goal of linking these features was successful
+
